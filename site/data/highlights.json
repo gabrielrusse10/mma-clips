@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-15T10:40:26.484Z",
+  "updated": "2026-12-16T06:24:19.084Z",
   "counts": {
     "scanned": 123,
-    "published": 234,
+    "published": 236,
     "sources": 7
   },
   "promotions": [
@@ -44,16 +44,88 @@
   ],
   "items": [
     {
-      "id": "0zwSyGgYq3o",
-      "title": "GREATEST KNOCKOUTS From 2026! 🧨",
-      "published": "2026-12-14T12:45:13.000Z",
+      "id": "VoiaeJEUoK4",
+      "title": "Full Fight | 鹿志村仁之介 vs. 太田忍 / Jinnosuke Kashimura vs. Yrysbek Tilenov - 2026.11.8 RIZIN.55",
+      "published": "2026-12-16T06:00:11.000Z",
+      "source": "rizin",
+      "sourceName": "RIZIN",
+      "channel": "RIZIN FIGHTING FEDERATION",
+      "thumbnail": "https://i3.ytimg.com/vi/VoiaeJEUoK4/hqdefault.jpg",
+      "views": 1612,
+      "score": 8,
+      "rank": 127.18
+    },
+    {
+      "id": "593s6C1qnSA",
+      "title": "Full Fight | 鈴木博昭 vs. 千春 / Hiroaki Suzuki vs. Chiharu - 2026.11.8 RIZIN.55",
+      "published": "2026-12-16T04:00:24.000Z",
+      "source": "rizin",
+      "sourceName": "RIZIN",
+      "channel": "RIZIN FIGHTING FEDERATION",
+      "thumbnail": "https://i2.ytimg.com/vi/593s6C1qnSA/hqdefault.jpg",
+      "views": 12931,
+      "score": 8,
+      "rank": 123.36
+    },
+    {
+      "id": "B-moG-vyGbw",
+      "title": "Full Fight | 中島太一 vs. 溝口司 / Taichi Nakajima vs. Tsukasa Mizoguchi 2026.11.8 RIZIN.55",
+      "published": "2026-12-16T02:00:06.000Z",
+      "source": "rizin",
+      "sourceName": "RIZIN",
+      "channel": "RIZIN FIGHTING FEDERATION",
+      "thumbnail": "https://i3.ytimg.com/vi/B-moG-vyGbw/hqdefault.jpg",
+      "views": 20175,
+      "score": 8,
+      "rank": 117.72
+    },
+    {
+      "id": "Sn1rR-zG1Bo",
+      "title": "🇩🇪 OBODOZIE 2-0 vs  ŽEMLA 5-0-1 🇨🇿",
+      "published": "2026-12-16T06:00:31.000Z",
+      "source": "oktagon",
+      "sourceName": "OKTAGON",
+      "channel": "OKTAGON CZSK",
+      "thumbnail": "https://i4.ytimg.com/vi/Sn1rR-zG1Bo/hqdefault.jpg",
+      "views": 27,
+      "score": 3,
+      "rank": 110.16
+    },
+    {
+      "id": "yaN-VEwk6Ug",
+      "title": "UFC HIGHLIGHTS TO WATCH WHEN YOU ARE BORED 🥱",
+      "published": "2026-12-15T16:18:30.000Z",
       "source": "ufc",
       "sourceName": "UFC",
       "channel": "UFC",
-      "thumbnail": "https://i1.ytimg.com/vi/0zwSyGgYq3o/hqdefault.jpg",
-      "views": 624674,
+      "thumbnail": "https://i2.ytimg.com/vi/yaN-VEwk6Ug/hqdefault.jpg",
+      "views": 721911,
       "score": 5,
-      "rank": 85.45
+      "rank": 96.43
+    },
+    {
+      "id": "E5Lkd4-fk3U",
+      "title": "THE MOST SHOCKING FINISHES FROM PFL AFRICA 4 | Kigali Highlights 🇷🇼",
+      "published": "2026-12-15T16:13:55.000Z",
+      "source": "pfl",
+      "sourceName": "PFL",
+      "channel": "PFL MMA",
+      "thumbnail": "https://i2.ytimg.com/vi/E5Lkd4-fk3U/hqdefault.jpg",
+      "views": 3687,
+      "score": 9,
+      "rank": 95.14
+    },
+    {
+      "id": "pSrYFHQSifA",
+      "title": "Olivia Bahsous vs. Malia Weaver | Muay Thai Full Fight",
+      "published": "2026-12-15T11:00:36.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i1.ytimg.com/vi/pSrYFHQSifA/hqdefault.jpg",
+      "views": 19378,
+      "score": 8,
+      "rank": 88.45
     },
     {
       "id": "HOBj_3Ldrig",
@@ -65,7 +137,19 @@
       "thumbnail": "https://i1.ytimg.com/vi/HOBj_3Ldrig/hqdefault.jpg",
       "views": 877471,
       "score": 15,
-      "rank": 84.87
+      "rank": 78.54
+    },
+    {
+      "id": "0zwSyGgYq3o",
+      "title": "GREATEST KNOCKOUTS From 2026! 🧨",
+      "published": "2026-12-14T12:45:13.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i1.ytimg.com/vi/0zwSyGgYq3o/hqdefault.jpg",
+      "views": 1104285,
+      "score": 5,
+      "rank": 70.73
     },
     {
       "id": "Flb4ob-evLE",
@@ -75,21 +159,9 @@
       "sourceName": "PFL",
       "channel": "PFL MMA",
       "thumbnail": "https://i3.ytimg.com/vi/Flb4ob-evLE/hqdefault.jpg",
-      "views": 5166,
+      "views": 5901,
       "score": 8,
-      "rank": 81.2
-    },
-    {
-      "id": "JFuPmhJXrNQ",
-      "title": "🇸🇰 #1 SMOLKOVÁ 11-3 vs  MENEZES 6-1 🇧🇷",
-      "published": "2026-12-14T15:00:00.000Z",
-      "source": "oktagon",
-      "sourceName": "OKTAGON",
-      "channel": "OKTAGON CZSK",
-      "thumbnail": "https://i3.ytimg.com/vi/JFuPmhJXrNQ/hqdefault.jpg",
-      "views": 1685,
-      "score": 3,
-      "rank": 73.86
+      "rank": 66.69
     },
     {
       "id": "7ukvYGf5Mrg",
@@ -99,45 +171,9 @@
       "sourceName": "UFC",
       "channel": "UFC",
       "thumbnail": "https://i4.ytimg.com/vi/7ukvYGf5Mrg/hqdefault.jpg",
-      "views": 426387,
+      "views": 547134,
       "score": 8,
-      "rank": 72.85
-    },
-    {
-      "id": "PGBxi2nOwrY",
-      "title": "A NEW KING IS CROWNED! | Bellator 263: Pitbull vs. McKee | Full Event",
-      "published": "2026-12-13T20:00:29.000Z",
-      "source": "bellator",
-      "sourceName": "Bellator",
-      "channel": "BellatorMMA",
-      "thumbnail": "https://i1.ytimg.com/vi/PGBxi2nOwrY/hqdefault.jpg",
-      "views": 26479,
-      "score": 7,
-      "rank": 69.99
-    },
-    {
-      "id": "AhmRgGWmaT0",
-      "title": "🇨🇿 LAMAČOVÁ vs  ERDÉLYIOVÁ 🇸🇰",
-      "published": "2026-12-14T13:00:30.000Z",
-      "source": "oktagon",
-      "sourceName": "OKTAGON",
-      "channel": "OKTAGON CZSK",
-      "thumbnail": "https://i2.ytimg.com/vi/AhmRgGWmaT0/hqdefault.jpg",
-      "views": 615,
-      "score": 3,
-      "rank": 69.71
-    },
-    {
-      "id": "r-F4Db2bqto",
-      "title": "China’s Knockout KING vs. The Mongolian BEAST 🔥 Tang Kai & Enkh-Orgil Baatarkhuu | Full Fights",
-      "published": "2026-12-11T01:00:08.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i3.ytimg.com/vi/r-F4Db2bqto/hqdefault.jpg",
-      "views": 28665,
-      "score": 13,
-      "rank": 62.34
+      "rank": 65.72
     },
     {
       "id": "SSHZnFQK0rg",
@@ -149,31 +185,31 @@
       "thumbnail": "https://i4.ytimg.com/vi/SSHZnFQK0rg/hqdefault.jpg",
       "views": 427810,
       "score": 15,
-      "rank": 62.04
+      "rank": 61.35
     },
     {
-      "id": "YVHFTBVdiHA",
-      "title": "Aziz Calim 🇵🇭🇮🇩 vs. Iszham Ramlan 🇲🇾 | Full Fight Replay | ONE Friday Fights 182",
-      "published": "2026-12-12T10:00:20.000Z",
+      "id": "PGBxi2nOwrY",
+      "title": "A NEW KING IS CROWNED! | Bellator 263: Pitbull vs. McKee | Full Event",
+      "published": "2026-12-13T20:00:29.000Z",
+      "source": "bellator",
+      "sourceName": "Bellator",
+      "channel": "BellatorMMA",
+      "thumbnail": "https://i1.ytimg.com/vi/PGBxi2nOwrY/hqdefault.jpg",
+      "views": 32056,
+      "score": 7,
+      "rank": 61.15
+    },
+    {
+      "id": "r-F4Db2bqto",
+      "title": "China’s Knockout KING vs. The Mongolian BEAST 🔥 Tang Kai & Enkh-Orgil Baatarkhuu | Full Fights",
+      "published": "2026-12-11T01:00:08.000Z",
       "source": "one",
       "sourceName": "ONE Championship",
       "channel": "ONE Championship",
-      "thumbnail": "https://i2.ytimg.com/vi/YVHFTBVdiHA/hqdefault.jpg",
-      "views": 131568,
-      "score": 8,
-      "rank": 61.3
-    },
-    {
-      "id": "bnxpG9Xg3TI",
-      "title": "THE NIGHT OF CHAMPIONS! | PFL Lyon 2025: Nemkov vs. Ferreira | Full Event",
-      "published": "2026-12-12T22:00:38.000Z",
-      "source": "pfl",
-      "sourceName": "PFL",
-      "channel": "PFL MMA",
-      "thumbnail": "https://i3.ytimg.com/vi/bnxpG9Xg3TI/hqdefault.jpg",
-      "views": 23152,
-      "score": 7,
-      "rank": 59.81
+      "thumbnail": "https://i3.ytimg.com/vi/r-F4Db2bqto/hqdefault.jpg",
+      "views": 28665,
+      "score": 13,
+      "rank": 59.89
     },
     {
       "id": "4kgy581mo8Q",
@@ -185,7 +221,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/4kgy581mo8Q/hqdefault.jpg",
       "views": 60066,
       "score": 18,
-      "rank": 58.28
+      "rank": 58.2
     },
     {
       "id": "5XjWT_tMvkc",
@@ -197,19 +233,31 @@
       "thumbnail": "https://i2.ytimg.com/vi/5XjWT_tMvkc/hqdefault.jpg",
       "views": 913245,
       "score": 15,
-      "rank": 57.91
+      "rank": 57.78
     },
     {
-      "id": "EDWgl0yWoHQ",
-      "title": "FOUR FIGHTS. FOUR FINISHES! | Bellator Women's Fights | Full Compilation",
-      "published": "2026-12-12T20:00:31.000Z",
-      "source": "bellator",
-      "sourceName": "Bellator",
-      "channel": "BellatorMMA",
-      "thumbnail": "https://i2.ytimg.com/vi/EDWgl0yWoHQ/hqdefault.jpg",
-      "views": 5836,
-      "score": 7,
-      "rank": 56.76
+      "id": "JFuPmhJXrNQ",
+      "title": "🇸🇰 #1 SMOLKOVÁ 11-3 vs  MENEZES 6-1 🇧🇷",
+      "published": "2026-12-14T15:00:00.000Z",
+      "source": "oktagon",
+      "sourceName": "OKTAGON",
+      "channel": "OKTAGON CZSK",
+      "thumbnail": "https://i3.ytimg.com/vi/JFuPmhJXrNQ/hqdefault.jpg",
+      "views": 2083,
+      "score": 3,
+      "rank": 57.13
+    },
+    {
+      "id": "YVHFTBVdiHA",
+      "title": "Aziz Calim 🇵🇭🇮🇩 vs. Iszham Ramlan 🇲🇾 | Full Fight Replay | ONE Friday Fights 182",
+      "published": "2026-12-12T10:00:20.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i2.ytimg.com/vi/YVHFTBVdiHA/hqdefault.jpg",
+      "views": 131568,
+      "score": 8,
+      "rank": 57.1
     },
     {
       "id": "sx2pgBnL04w",
@@ -221,43 +269,31 @@
       "thumbnail": "https://i4.ytimg.com/vi/sx2pgBnL04w/hqdefault.jpg",
       "views": 435845,
       "score": 15,
-      "rank": 55.76
+      "rank": 55.68
     },
     {
-      "id": "Yv61PGqT59I",
-      "title": "2026 PFL Africa: Kigali | Full Event",
-      "published": "2026-12-12T21:37:23.000Z",
+      "id": "bnxpG9Xg3TI",
+      "title": "THE NIGHT OF CHAMPIONS! | PFL Lyon 2025: Nemkov vs. Ferreira | Full Event",
+      "published": "2026-12-12T22:00:38.000Z",
       "source": "pfl",
       "sourceName": "PFL",
       "channel": "PFL MMA",
-      "thumbnail": "https://i2.ytimg.com/vi/Yv61PGqT59I/hqdefault.jpg",
-      "views": 75194,
-      "score": 4,
-      "rank": 55.72
+      "thumbnail": "https://i3.ytimg.com/vi/bnxpG9Xg3TI/hqdefault.jpg",
+      "views": 24362,
+      "score": 7,
+      "rank": 54.54
     },
     {
-      "id": "w5fMBDBPBlA",
-      "title": "KO승을 믿었던 디에고 로페스 #UFC335",
-      "published": "2026-12-13T06:17:41.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i4.ytimg.com/vi/w5fMBDBPBlA/hqdefault.jpg",
-      "views": 7895,
-      "score": 4,
-      "rank": 55.01
-    },
-    {
-      "id": "brweJ455Vi4",
-      "title": "ONE Friday Fights 182 | EXPLOSIVE Highlights 🔥",
-      "published": "2026-12-12T12:00:04.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i3.ytimg.com/vi/brweJ455Vi4/hqdefault.jpg",
-      "views": 68477,
-      "score": 5,
-      "rank": 54.69
+      "id": "AhmRgGWmaT0",
+      "title": "🇨🇿 LAMAČOVÁ vs  ERDÉLYIOVÁ 🇸🇰",
+      "published": "2026-12-14T13:00:30.000Z",
+      "source": "oktagon",
+      "sourceName": "OKTAGON",
+      "channel": "OKTAGON CZSK",
+      "thumbnail": "https://i2.ytimg.com/vi/AhmRgGWmaT0/hqdefault.jpg",
+      "views": 722,
+      "score": 3,
+      "rank": 54.14
     },
     {
       "id": "wY3IBheX3gY",
@@ -269,19 +305,19 @@
       "thumbnail": "https://i4.ytimg.com/vi/wY3IBheX3gY/hqdefault.jpg",
       "views": 181235,
       "score": 12,
-      "rank": 53.53
+      "rank": 52.98
     },
     {
-      "id": "MpqH0zkRra4",
-      "title": "Jorge Masvidal vs Mike Parry in 2027?! #ufc335",
-      "published": "2026-12-13T04:01:42.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i2.ytimg.com/vi/MpqH0zkRra4/hqdefault.jpg",
-      "views": 9609,
-      "score": 3,
-      "rank": 52.45
+      "id": "EDWgl0yWoHQ",
+      "title": "FOUR FIGHTS. FOUR FINISHES! | Bellator Women's Fights | Full Compilation",
+      "published": "2026-12-12T20:00:31.000Z",
+      "source": "bellator",
+      "sourceName": "Bellator",
+      "channel": "BellatorMMA",
+      "thumbnail": "https://i2.ytimg.com/vi/EDWgl0yWoHQ/hqdefault.jpg",
+      "views": 6065,
+      "score": 7,
+      "rank": 51.69
     },
     {
       "id": "CSxmsZX8iOk",
@@ -293,43 +329,31 @@
       "thumbnail": "https://i4.ytimg.com/vi/CSxmsZX8iOk/hqdefault.jpg",
       "views": 341087,
       "score": 13,
-      "rank": 50.75
+      "rank": 50.69
     },
     {
-      "id": "VbDi8rRSMnA",
-      "title": "Prajanchai 🇹🇭 vs. Wang Junguang 🇨🇳 | Kickboxing Full Fight",
-      "published": "2026-12-09T11:00:19.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i3.ytimg.com/vi/VbDi8rRSMnA/hqdefault.jpg",
-      "views": 115229,
-      "score": 8,
-      "rank": 50.56
-    },
-    {
-      "id": "I1a5bTGX7DY",
-      "title": "EUROPE'S ELITE FINISHERS! Lapilus, Habirora, Doumbé & Abdouraguimov | Full Fight Compilation",
-      "published": "2026-12-10T20:00:39.000Z",
+      "id": "Yv61PGqT59I",
+      "title": "2026 PFL Africa: Kigali | Full Event",
+      "published": "2026-12-12T21:37:23.000Z",
       "source": "pfl",
       "sourceName": "PFL",
       "channel": "PFL MMA",
-      "thumbnail": "https://i2.ytimg.com/vi/I1a5bTGX7DY/hqdefault.jpg",
-      "views": 12599,
-      "score": 8,
-      "rank": 50.22
+      "thumbnail": "https://i2.ytimg.com/vi/Yv61PGqT59I/hqdefault.jpg",
+      "views": 75384,
+      "score": 4,
+      "rank": 50.41
     },
     {
-      "id": "uFGln5jl2Ss",
-      "title": "🇨🇿 LAMAČOVÁ vs. ERDÉLYIOVÁ 🇸🇰",
-      "published": "2026-12-13T09:00:01.000Z",
-      "source": "oktagon",
-      "sourceName": "OKTAGON",
-      "channel": "OKTAGON CZSK",
-      "thumbnail": "https://i2.ytimg.com/vi/uFGln5jl2Ss/hqdefault.jpg",
-      "views": 808,
-      "score": 3,
-      "rank": 50.21
+      "id": "brweJ455Vi4",
+      "title": "ONE Friday Fights 182 | EXPLOSIVE Highlights 🔥",
+      "published": "2026-12-12T12:00:04.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i3.ytimg.com/vi/brweJ455Vi4/hqdefault.jpg",
+      "views": 68477,
+      "score": 5,
+      "rank": 50.32
     },
     {
       "id": "Py7r_DoKyWM",
@@ -341,7 +365,43 @@
       "thumbnail": "https://i1.ytimg.com/vi/Py7r_DoKyWM/hqdefault.jpg",
       "views": 28203,
       "score": 12,
-      "rank": 49.78
+      "rank": 49.29
+    },
+    {
+      "id": "VbDi8rRSMnA",
+      "title": "Prajanchai 🇹🇭 vs. Wang Junguang 🇨🇳 | Kickboxing Full Fight",
+      "published": "2026-12-09T11:00:19.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i3.ytimg.com/vi/VbDi8rRSMnA/hqdefault.jpg",
+      "views": 115229,
+      "score": 8,
+      "rank": 49.05
+    },
+    {
+      "id": "w5fMBDBPBlA",
+      "title": "KO승을 믿었던 디에고 로페스 #UFC335",
+      "published": "2026-12-13T06:17:41.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i4.ytimg.com/vi/w5fMBDBPBlA/hqdefault.jpg",
+      "views": 8049,
+      "score": 4,
+      "rank": 48.59
+    },
+    {
+      "id": "I1a5bTGX7DY",
+      "title": "EUROPE'S ELITE FINISHERS! Lapilus, Habirora, Doumbé & Abdouraguimov | Full Fight Compilation",
+      "published": "2026-12-10T20:00:39.000Z",
+      "source": "pfl",
+      "sourceName": "PFL",
+      "channel": "PFL MMA",
+      "thumbnail": "https://i2.ytimg.com/vi/I1a5bTGX7DY/hqdefault.jpg",
+      "views": 12642,
+      "score": 8,
+      "rank": 47.95
     },
     {
       "id": "ibzDoec5L5Q",
@@ -353,19 +413,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/ibzDoec5L5Q/hqdefault.jpg",
       "views": 17951,
       "score": 8,
-      "rank": 49.49
-    },
-    {
-      "id": "xKoS4FPzyls",
-      "title": "2026 MENA 12 | Full Event",
-      "published": "2026-12-11T18:25:26.000Z",
-      "source": "pfl",
-      "sourceName": "PFL",
-      "channel": "PFL MMA",
-      "thumbnail": "https://i1.ytimg.com/vi/xKoS4FPzyls/hqdefault.jpg",
-      "views": 67778,
-      "score": 4,
-      "rank": 48.71
+      "rank": 47.53
     },
     {
       "id": "qUnUCbOswE8",
@@ -377,31 +425,31 @@
       "thumbnail": "https://i2.ytimg.com/vi/qUnUCbOswE8/hqdefault.jpg",
       "views": 165319,
       "score": 8,
-      "rank": 48.09
+      "rank": 47.15
     },
     {
-      "id": "_8WZqgYjtwY",
-      "title": "BJJ meets SAMBO 🤼 When Kade Ruotolo and Uali Kurzhev battled for submission grappling gold!",
-      "published": "2026-12-11T23:00:15.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i4.ytimg.com/vi/_8WZqgYjtwY/hqdefault.jpg",
-      "views": 6798,
-      "score": 5,
-      "rank": 47.62
+      "id": "rXMsyXUzsc8",
+      "title": "EVERY SUBMISSION VICTORY! | James “The Strabanimal” Gallagher | Full Fight Compilation",
+      "published": "2026-11-24T20:00:20.000Z",
+      "source": "bellator",
+      "sourceName": "Bellator",
+      "channel": "BellatorMMA",
+      "thumbnail": "https://i3.ytimg.com/vi/rXMsyXUzsc8/hqdefault.jpg",
+      "views": 12219,
+      "score": 13,
+      "rank": 46.81
     },
     {
-      "id": "c16o-oRRKEQ",
-      "title": "Every Diego Lopes Finish! 🤠",
-      "published": "2026-12-11T12:45:12.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i4.ytimg.com/vi/c16o-oRRKEQ/hqdefault.jpg",
-      "views": 64810,
-      "score": 4,
-      "rank": 47.6
+      "id": "jbKTde81ZFg",
+      "title": "Bellator's Most SHOCKING Championship Finishes | Full Fight Compilation",
+      "published": "2026-11-21T20:00:06.000Z",
+      "source": "bellator",
+      "sourceName": "Bellator",
+      "channel": "BellatorMMA",
+      "thumbnail": "https://i3.ytimg.com/vi/jbKTde81ZFg/hqdefault.jpg",
+      "views": 44354,
+      "score": 12,
+      "rank": 46.52
     },
     {
       "id": "wIf6mOJLAUg",
@@ -413,43 +461,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/wIf6mOJLAUg/hqdefault.jpg",
       "views": 58621,
       "score": 8,
-      "rank": 47.56
-    },
-    {
-      "id": "9uYbIHy6fzc",
-      "title": "THE UNDEFEATED CHAMPION FALLS! | Jason Jackson v Yaroslav Amosov | Full Fight | Bellator 301",
-      "published": "2026-12-09T20:00:14.000Z",
-      "source": "bellator",
-      "sourceName": "Bellator",
-      "channel": "BellatorMMA",
-      "thumbnail": "https://i2.ytimg.com/vi/9uYbIHy6fzc/hqdefault.jpg",
-      "views": 11764,
-      "score": 8,
-      "rank": 47.41
-    },
-    {
-      "id": "rXMsyXUzsc8",
-      "title": "EVERY SUBMISSION VICTORY! | James “The Strabanimal” Gallagher | Full Fight Compilation",
-      "published": "2026-11-24T20:00:20.000Z",
-      "source": "bellator",
-      "sourceName": "Bellator",
-      "channel": "BellatorMMA",
-      "thumbnail": "https://i3.ytimg.com/vi/rXMsyXUzsc8/hqdefault.jpg",
-      "views": 12186,
-      "score": 13,
-      "rank": 46.97
-    },
-    {
-      "id": "jbKTde81ZFg",
-      "title": "Bellator's Most SHOCKING Championship Finishes | Full Fight Compilation",
-      "published": "2026-11-21T20:00:06.000Z",
-      "source": "bellator",
-      "sourceName": "Bellator",
-      "channel": "BellatorMMA",
-      "thumbnail": "https://i3.ytimg.com/vi/jbKTde81ZFg/hqdefault.jpg",
-      "views": 44245,
-      "score": 12,
-      "rank": 46.65
+      "rank": 46.4
     },
     {
       "id": "UnoK-_vwvUQ",
@@ -461,7 +473,19 @@
       "thumbnail": "https://i2.ytimg.com/vi/UnoK-_vwvUQ/hqdefault.jpg",
       "views": 15400,
       "score": 12,
-      "rank": 46.64
+      "rank": 46.37
+    },
+    {
+      "id": "MpqH0zkRra4",
+      "title": "Jorge Masvidal vs Mike Parry in 2027?! #ufc335",
+      "published": "2026-12-13T04:01:42.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i2.ytimg.com/vi/MpqH0zkRra4/hqdefault.jpg",
+      "views": 9609,
+      "score": 3,
+      "rank": 46.33
     },
     {
       "id": "q61zEIMNHoY",
@@ -473,43 +497,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/q61zEIMNHoY/hqdefault.jpg",
       "views": 449334,
       "score": 8,
-      "rank": 46.47
-    },
-    {
-      "id": "Qrz5K7fRZXs",
-      "title": "Malaysia Stand Up 👑🇲🇾 Aliff vs. Sam-A | Muay Thai Full Fight",
-      "published": "2026-12-07T11:00:07.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i2.ytimg.com/vi/Qrz5K7fRZXs/hqdefault.jpg",
-      "views": 63229,
-      "score": 8,
-      "rank": 46.33
-    },
-    {
-      "id": "w-6YzpCnT5g",
-      "title": "Alex Pereira vs Sean Strickland | FULL FIGHT",
-      "published": "2026-11-28T12:45:38.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i4.ytimg.com/vi/w-6YzpCnT5g/hqdefault.jpg",
-      "views": 1349321,
-      "score": 8,
-      "rank": 46.1
-    },
-    {
-      "id": "75yq9ZUtDAs",
-      "title": "Johan Ghazali vs. Diego Paez II | Muay Thai Full Fight",
-      "published": "2026-12-06T11:00:35.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i4.ytimg.com/vi/75yq9ZUtDAs/hqdefault.jpg",
-      "views": 104023,
-      "score": 8,
-      "rank": 46.08
+      "rank": 45.99
     },
     {
       "id": "BKrCKnIrZt0",
@@ -521,31 +509,31 @@
       "thumbnail": "https://i3.ytimg.com/vi/BKrCKnIrZt0/hqdefault.jpg",
       "views": 165918,
       "score": 11,
-      "rank": 46.04
+      "rank": 45.96
     },
     {
-      "id": "Bxz3Ecr1SEE",
-      "title": "LEFT HOOK. LIGHTS OUT! | Sergey Bilostenniy v Karl Williams | Full Fight",
-      "published": "2026-12-08T17:00:31.000Z",
-      "source": "pfl",
-      "sourceName": "PFL",
-      "channel": "PFL MMA",
-      "thumbnail": "https://i3.ytimg.com/vi/Bxz3Ecr1SEE/hqdefault.jpg",
-      "views": 18475,
-      "score": 8,
-      "rank": 45.99
-    },
-    {
-      "id": "p-y-X7HK9WI",
-      "title": "Shara Magomedov vs Marc-Andre Barriault | FULL FIGHT | UFC Saudi Arabia",
-      "published": "2026-12-01T17:30:34.000Z",
+      "id": "w-6YzpCnT5g",
+      "title": "Alex Pereira vs Sean Strickland | FULL FIGHT",
+      "published": "2026-11-28T12:45:38.000Z",
       "source": "ufc",
       "sourceName": "UFC",
       "channel": "UFC",
-      "thumbnail": "https://i1.ytimg.com/vi/p-y-X7HK9WI/hqdefault.jpg",
-      "views": 611670,
+      "thumbnail": "https://i4.ytimg.com/vi/w-6YzpCnT5g/hqdefault.jpg",
+      "views": 1349321,
       "score": 8,
-      "rank": 45.94
+      "rank": 45.86
+    },
+    {
+      "id": "9uYbIHy6fzc",
+      "title": "THE UNDEFEATED CHAMPION FALLS! | Jason Jackson v Yaroslav Amosov | Full Fight | Bellator 301",
+      "published": "2026-12-09T20:00:14.000Z",
+      "source": "bellator",
+      "sourceName": "Bellator",
+      "channel": "BellatorMMA",
+      "thumbnail": "https://i2.ytimg.com/vi/9uYbIHy6fzc/hqdefault.jpg",
+      "views": 11989,
+      "score": 8,
+      "rank": 45.77
     },
     {
       "id": "HIIHHfDrzkc",
@@ -557,7 +545,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/HIIHHfDrzkc/hqdefault.jpg",
       "views": 16015,
       "score": 12,
-      "rank": 45.92
+      "rank": 45.71
     },
     {
       "id": "-Lk-imjYgU0",
@@ -569,7 +557,31 @@
       "thumbnail": "https://i2.ytimg.com/vi/-Lk-imjYgU0/hqdefault.jpg",
       "views": 22060,
       "score": 13,
-      "rank": 45.76
+      "rank": 45.71
+    },
+    {
+      "id": "p-y-X7HK9WI",
+      "title": "Shara Magomedov vs Marc-Andre Barriault | FULL FIGHT | UFC Saudi Arabia",
+      "published": "2026-12-01T17:30:34.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i1.ytimg.com/vi/p-y-X7HK9WI/hqdefault.jpg",
+      "views": 611670,
+      "score": 8,
+      "rank": 45.58
+    },
+    {
+      "id": "xKoS4FPzyls",
+      "title": "2026 MENA 12 | Full Event",
+      "published": "2026-12-11T18:25:26.000Z",
+      "source": "pfl",
+      "sourceName": "PFL",
+      "channel": "PFL MMA",
+      "thumbnail": "https://i1.ytimg.com/vi/xKoS4FPzyls/hqdefault.jpg",
+      "views": 68214,
+      "score": 4,
+      "rank": 45.52
     },
     {
       "id": "KA7Z063RclI",
@@ -581,43 +593,31 @@
       "thumbnail": "https://i4.ytimg.com/vi/KA7Z063RclI/hqdefault.jpg",
       "views": 23142,
       "score": 12,
-      "rank": 45.63
+      "rank": 45.49
     },
     {
-      "id": "cC0nk9Dok0I",
-      "title": "Nico Carrillo vs. Zhou Jiaqiang | Kickboxing Full Fight",
-      "published": "2026-12-07T03:00:09.000Z",
+      "id": "Qrz5K7fRZXs",
+      "title": "Malaysia Stand Up 👑🇲🇾 Aliff vs. Sam-A | Muay Thai Full Fight",
+      "published": "2026-12-07T11:00:07.000Z",
       "source": "one",
       "sourceName": "ONE Championship",
       "channel": "ONE Championship",
-      "thumbnail": "https://i4.ytimg.com/vi/cC0nk9Dok0I/hqdefault.jpg",
-      "views": 51885,
+      "thumbnail": "https://i2.ytimg.com/vi/Qrz5K7fRZXs/hqdefault.jpg",
+      "views": 63229,
       "score": 8,
-      "rank": 45.59
+      "rank": 45.4
     },
     {
-      "id": "1uNSMeZ0sCQ",
-      "title": "Charles Oliveira vs Max Holloway 2 | FULL FIGHT | UFC 335",
-      "published": "2026-11-29T12:45:16.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i2.ytimg.com/vi/1uNSMeZ0sCQ/hqdefault.jpg",
-      "views": 616467,
+      "id": "75yq9ZUtDAs",
+      "title": "Johan Ghazali vs. Diego Paez II | Muay Thai Full Fight",
+      "published": "2026-12-06T11:00:35.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i4.ytimg.com/vi/75yq9ZUtDAs/hqdefault.jpg",
+      "views": 104023,
       "score": 8,
-      "rank": 45.07
-    },
-    {
-      "id": "a8fcWptWaaM",
-      "title": "Every Jiri Prochazka KNOCKOUT AND SUBMISSION",
-      "published": "2026-11-16T12:45:06.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i2.ytimg.com/vi/a8fcWptWaaM/hqdefault.jpg",
-      "views": 256008,
-      "score": 10,
-      "rank": 44.98
+      "rank": 45.32
     },
     {
       "id": "Pm1X4FR3Q-4",
@@ -629,31 +629,67 @@
       "thumbnail": "https://i1.ytimg.com/vi/Pm1X4FR3Q-4/hqdefault.jpg",
       "views": 14675,
       "score": 13,
-      "rank": 44.97
+      "rank": 44.93
     },
     {
-      "id": "TdDFOb3kDjY",
-      "title": "NEXT-LEVEL BJJ 🤯🥋 Tye Ruotolo vs. Pawel Jaworski | Submission Grappling Full Fight",
-      "published": "2026-11-01T03:00:40.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i1.ytimg.com/vi/TdDFOb3kDjY/hqdefault.jpg",
-      "views": 14474,
-      "score": 13,
-      "rank": 44.85
-    },
-    {
-      "id": "xJXxxQA5-ok",
-      "title": "Israel Adesanya vs Kelvin Gastelum | FULL FIGHT | UFC Saudi Arabia",
-      "published": "2026-11-30T17:30:24.000Z",
+      "id": "a8fcWptWaaM",
+      "title": "Every Jiri Prochazka KNOCKOUT AND SUBMISSION",
+      "published": "2026-11-16T12:45:06.000Z",
       "source": "ufc",
       "sourceName": "UFC",
       "channel": "UFC",
-      "thumbnail": "https://i1.ytimg.com/vi/xJXxxQA5-ok/hqdefault.jpg",
-      "views": 340603,
+      "thumbnail": "https://i2.ytimg.com/vi/a8fcWptWaaM/hqdefault.jpg",
+      "views": 256008,
+      "score": 10,
+      "rank": 44.89
+    },
+    {
+      "id": "1uNSMeZ0sCQ",
+      "title": "Charles Oliveira vs Max Holloway 2 | FULL FIGHT | UFC 335",
+      "published": "2026-11-29T12:45:16.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i2.ytimg.com/vi/1uNSMeZ0sCQ/hqdefault.jpg",
+      "views": 616467,
       "score": 8,
-      "rank": 44.49
+      "rank": 44.8
+    },
+    {
+      "id": "Bxz3Ecr1SEE",
+      "title": "LEFT HOOK. LIGHTS OUT! | Sergey Bilostenniy v Karl Williams | Full Fight",
+      "published": "2026-12-08T17:00:31.000Z",
+      "source": "pfl",
+      "sourceName": "PFL",
+      "channel": "PFL MMA",
+      "thumbnail": "https://i3.ytimg.com/vi/Bxz3Ecr1SEE/hqdefault.jpg",
+      "views": 18520,
+      "score": 8,
+      "rank": 44.76
+    },
+    {
+      "id": "cC0nk9Dok0I",
+      "title": "Nico Carrillo vs. Zhou Jiaqiang | Kickboxing Full Fight",
+      "published": "2026-12-07T03:00:09.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i4.ytimg.com/vi/cC0nk9Dok0I/hqdefault.jpg",
+      "views": 51885,
+      "score": 8,
+      "rank": 44.72
+    },
+    {
+      "id": "c16o-oRRKEQ",
+      "title": "Every Diego Lopes Finish! 🤠",
+      "published": "2026-12-11T12:45:12.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i4.ytimg.com/vi/c16o-oRRKEQ/hqdefault.jpg",
+      "views": 64810,
+      "score": 4,
+      "rank": 44.68
     },
     {
       "id": "ilnPocG0oq0",
@@ -665,7 +701,43 @@
       "thumbnail": "https://i2.ytimg.com/vi/ilnPocG0oq0/hqdefault.jpg",
       "views": 811351,
       "score": 8,
-      "rank": 44.42
+      "rank": 44.24
+    },
+    {
+      "id": "xJXxxQA5-ok",
+      "title": "Israel Adesanya vs Kelvin Gastelum | FULL FIGHT | UFC Saudi Arabia",
+      "published": "2026-11-30T17:30:24.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i1.ytimg.com/vi/xJXxxQA5-ok/hqdefault.jpg",
+      "views": 340603,
+      "score": 8,
+      "rank": 44.18
+    },
+    {
+      "id": "_8WZqgYjtwY",
+      "title": "BJJ meets SAMBO 🤼 When Kade Ruotolo and Uali Kurzhev battled for submission grappling gold!",
+      "published": "2026-12-11T23:00:15.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i4.ytimg.com/vi/_8WZqgYjtwY/hqdefault.jpg",
+      "views": 6798,
+      "score": 5,
+      "rank": 44.17
+    },
+    {
+      "id": "nF-07OPvqtY",
+      "title": "LEGENDARY CARD! | Bellator 106: Chandler vs Alvarez 2 | Full Event Compilation",
+      "published": "2026-11-15T20:00:36.000Z",
+      "source": "bellator",
+      "sourceName": "Bellator",
+      "channel": "BellatorMMA",
+      "thumbnail": "https://i3.ytimg.com/vi/nF-07OPvqtY/hqdefault.jpg",
+      "views": 143513,
+      "score": 10,
+      "rank": 43.81
     },
     {
       "id": "giBuFTvAMoA",
@@ -677,7 +749,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/giBuFTvAMoA/hqdefault.jpg",
       "views": 37762,
       "score": 8,
-      "rank": 44.32
+      "rank": 43.56
     },
     {
       "id": "awD7tF4y1kA",
@@ -689,19 +761,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/awD7tF4y1kA/hqdefault.jpg",
       "views": 43924,
       "score": 8,
-      "rank": 44.26
-    },
-    {
-      "id": "nF-07OPvqtY",
-      "title": "LEGENDARY CARD! | Bellator 106: Chandler vs Alvarez 2 | Full Event Compilation",
-      "published": "2026-11-15T20:00:36.000Z",
-      "source": "bellator",
-      "sourceName": "Bellator",
-      "channel": "BellatorMMA",
-      "thumbnail": "https://i3.ytimg.com/vi/nF-07OPvqtY/hqdefault.jpg",
-      "views": 143309,
-      "score": 10,
-      "rank": 43.89
+      "rank": 43.55
     },
     {
       "id": "jPlpLb_6Nfo",
@@ -713,7 +773,19 @@
       "thumbnail": "https://i3.ytimg.com/vi/jPlpLb_6Nfo/hqdefault.jpg",
       "views": 187387,
       "score": 8,
-      "rank": 43.84
+      "rank": 43.48
+    },
+    {
+      "id": "uFGln5jl2Ss",
+      "title": "🇨🇿 LAMAČOVÁ vs. ERDÉLYIOVÁ 🇸🇰",
+      "published": "2026-12-13T09:00:01.000Z",
+      "source": "oktagon",
+      "sourceName": "OKTAGON",
+      "channel": "OKTAGON CZSK",
+      "thumbnail": "https://i2.ytimg.com/vi/uFGln5jl2Ss/hqdefault.jpg",
+      "views": 808,
+      "score": 3,
+      "rank": 43.33
     },
     {
       "id": "yMRI6t14AUY",
@@ -725,7 +797,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/yMRI6t14AUY/hqdefault.jpg",
       "views": 131429,
       "score": 8,
-      "rank": 43.71
+      "rank": 43.3
     },
     {
       "id": "Vl07BwdLs-w",
@@ -737,19 +809,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/Vl07BwdLs-w/hqdefault.jpg",
       "views": 1046243,
       "score": 8,
-      "rank": 43.31
-    },
-    {
-      "id": "bLiqIyPasu8",
-      "title": "Diego Lopes vs Steve Garcia | FULL FIGHT | UFC 335",
-      "published": "2026-11-30T15:30:18.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i3.ytimg.com/vi/bLiqIyPasu8/hqdefault.jpg",
-      "views": 171736,
-      "score": 8,
-      "rank": 43.27
+      "rank": 43.23
     },
     {
       "id": "ILPWCCLb16E",
@@ -761,7 +821,19 @@
       "thumbnail": "https://i2.ytimg.com/vi/ILPWCCLb16E/hqdefault.jpg",
       "views": 1784473,
       "score": 8,
-      "rank": 43.24
+      "rank": 43.2
+    },
+    {
+      "id": "bLiqIyPasu8",
+      "title": "Diego Lopes vs Steve Garcia | FULL FIGHT | UFC 335",
+      "published": "2026-11-30T15:30:18.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i3.ytimg.com/vi/bLiqIyPasu8/hqdefault.jpg",
+      "views": 171736,
+      "score": 8,
+      "rank": 42.96
     },
     {
       "id": "ngkbFZZMmp8",
@@ -773,19 +845,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/ngkbFZZMmp8/hqdefault.jpg",
       "views": 404846,
       "score": 8,
-      "rank": 42.61
-    },
-    {
-      "id": "PpbS1QeZ2vE",
-      "title": "REVENGE. CHAMPIONSHIP GOLD. UNFINISHED BUSINESS! | Bellator 277: McKee vs. Pitbull 2 | Full Event",
-      "published": "2026-12-06T20:00:07.000Z",
-      "source": "bellator",
-      "sourceName": "Bellator",
-      "channel": "BellatorMMA",
-      "thumbnail": "https://i1.ytimg.com/vi/PpbS1QeZ2vE/hqdefault.jpg",
-      "views": 33325,
-      "score": 7,
-      "rank": 42.5
+      "rank": 42.47
     },
     {
       "id": "RaFdEx9a7PU",
@@ -797,7 +857,19 @@
       "thumbnail": "https://i3.ytimg.com/vi/RaFdEx9a7PU/hqdefault.jpg",
       "views": 246714,
       "score": 8,
-      "rank": 42.33
+      "rank": 42.15
+    },
+    {
+      "id": "PpbS1QeZ2vE",
+      "title": "REVENGE. CHAMPIONSHIP GOLD. UNFINISHED BUSINESS! | Bellator 277: McKee vs. Pitbull 2 | Full Event",
+      "published": "2026-12-06T20:00:07.000Z",
+      "source": "bellator",
+      "sourceName": "Bellator",
+      "channel": "BellatorMMA",
+      "thumbnail": "https://i1.ytimg.com/vi/PpbS1QeZ2vE/hqdefault.jpg",
+      "views": 33458,
+      "score": 7,
+      "rank": 41.68
     },
     {
       "id": "oO0uZVNqJhE",
@@ -809,31 +881,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/oO0uZVNqJhE/hqdefault.jpg",
       "views": 79349,
       "score": 8,
-      "rank": 42
-    },
-    {
-      "id": "EF9VzD3VXgY",
-      "title": "The CRAZIEST Fight Of The Year?! 😱 Petsangwan vs. Jomhod | Muay Thai Full Fight",
-      "published": "2026-12-05T13:00:14.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i2.ytimg.com/vi/EF9VzD3VXgY/hqdefault.jpg",
-      "views": 15021,
-      "score": 8,
-      "rank": 41.88
-    },
-    {
-      "id": "cFGyRUkA96I",
-      "title": "Jonathan Haggerty vs. Hiroki Akimoto | ONE SAMURAI 4 | Kickboxing Full Fight",
-      "published": "2026-11-24T11:00:05.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i4.ytimg.com/vi/cFGyRUkA96I/hqdefault.jpg",
-      "views": 196941,
-      "score": 8,
-      "rank": 41.73
+      "rank": 41.68
     },
     {
       "id": "Jq0BnRU6R9Q",
@@ -845,7 +893,19 @@
       "thumbnail": "https://i3.ytimg.com/vi/Jq0BnRU6R9Q/hqdefault.jpg",
       "views": 220431,
       "score": 8,
-      "rank": 41.72
+      "rank": 41.57
+    },
+    {
+      "id": "cFGyRUkA96I",
+      "title": "Jonathan Haggerty vs. Hiroki Akimoto | ONE SAMURAI 4 | Kickboxing Full Fight",
+      "published": "2026-11-24T11:00:05.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i4.ytimg.com/vi/cFGyRUkA96I/hqdefault.jpg",
+      "views": 196941,
+      "score": 8,
+      "rank": 41.56
     },
     {
       "id": "cDP604urgHg",
@@ -857,7 +917,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/cDP604urgHg/hqdefault.jpg",
       "views": 343874,
       "score": 8,
-      "rank": 41.62
+      "rank": 41.53
     },
     {
       "id": "Wsw263uLuBI",
@@ -869,7 +929,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/Wsw263uLuBI/hqdefault.jpg",
       "views": 133038,
       "score": 8,
-      "rank": 41.5
+      "rank": 41.3
     },
     {
       "id": "dxcCzgqvuxY",
@@ -881,7 +941,19 @@
       "thumbnail": "https://i1.ytimg.com/vi/dxcCzgqvuxY/hqdefault.jpg",
       "views": 281701,
       "score": 8,
-      "rank": 41.39
+      "rank": 41.29
+    },
+    {
+      "id": "EF9VzD3VXgY",
+      "title": "The CRAZIEST Fight Of The Year?! 😱 Petsangwan vs. Jomhod | Muay Thai Full Fight",
+      "published": "2026-12-05T13:00:14.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i2.ytimg.com/vi/EF9VzD3VXgY/hqdefault.jpg",
+      "views": 15021,
+      "score": 8,
+      "rank": 41.24
     },
     {
       "id": "KgrLf8kxv3A",
@@ -893,43 +965,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/KgrLf8kxv3A/hqdefault.jpg",
       "views": 277517,
       "score": 8,
-      "rank": 41.15
-    },
-    {
-      "id": "cFNaD7CWLAw",
-      "title": "Biggest Rivalries in Bellator History | Full Fights Compilation",
-      "published": "2026-12-05T20:00:37.000Z",
-      "source": "bellator",
-      "sourceName": "Bellator",
-      "channel": "BellatorMMA",
-      "thumbnail": "https://i4.ytimg.com/vi/cFNaD7CWLAw/hqdefault.jpg",
-      "views": 8054,
-      "score": 8,
-      "rank": 41.05
-    },
-    {
-      "id": "7_xk8f1yt3c",
-      "title": "SCARY FINISHES From UFC Vegas 123 | UFC Highlights",
-      "published": "2026-11-01T02:59:17.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i4.ytimg.com/vi/7_xk8f1yt3c/hqdefault.jpg",
-      "views": 161501,
-      "score": 9,
-      "rank": 41.04
-    },
-    {
-      "id": "Ghx-mXOHNXM",
-      "title": "Every Alex Pereira Knockout 🗿",
-      "published": "2026-12-08T15:00:01.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i4.ytimg.com/vi/Ghx-mXOHNXM/hqdefault.jpg",
-      "views": 34383,
-      "score": 5,
-      "rank": 40.93
+      "rank": 41.06
     },
     {
       "id": "X2--sozRzcE",
@@ -941,7 +977,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/X2--sozRzcE/hqdefault.jpg",
       "views": 357972,
       "score": 8,
-      "rank": 40.85
+      "rank": 40.79
     },
     {
       "id": "R813Pn--26o",
@@ -953,7 +989,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/R813Pn--26o/hqdefault.jpg",
       "views": 435032,
       "score": 8,
-      "rank": 40.84
+      "rank": 40.79
     },
     {
       "id": "a8sOYBIa-UQ",
@@ -965,19 +1001,19 @@
       "thumbnail": "https://i2.ytimg.com/vi/a8sOYBIa-UQ/hqdefault.jpg",
       "views": 352635,
       "score": 8,
-      "rank": 40.82
+      "rank": 40.77
     },
     {
-      "id": "baYZYLIAFsc",
-      "title": "Three LOW BLOWS?! 😱 Ranma vs. Chalamkaw | Kickboxing Full Fight",
-      "published": "2026-11-30T11:00:36.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i3.ytimg.com/vi/baYZYLIAFsc/hqdefault.jpg",
-      "views": 36100,
+      "id": "cFNaD7CWLAw",
+      "title": "Biggest Rivalries in Bellator History | Full Fights Compilation",
+      "published": "2026-12-05T20:00:37.000Z",
+      "source": "bellator",
+      "sourceName": "Bellator",
+      "channel": "BellatorMMA",
+      "thumbnail": "https://i4.ytimg.com/vi/cFNaD7CWLAw/hqdefault.jpg",
+      "views": 8134,
       "score": 8,
-      "rank": 40.49
+      "rank": 40.39
     },
     {
       "id": "L6bstnDzK7Q",
@@ -989,7 +1025,19 @@
       "thumbnail": "https://i1.ytimg.com/vi/L6bstnDzK7Q/hqdefault.jpg",
       "views": 155807,
       "score": 8,
-      "rank": 40.49
+      "rank": 40.38
+    },
+    {
+      "id": "baYZYLIAFsc",
+      "title": "Three LOW BLOWS?! 😱 Ranma vs. Chalamkaw | Kickboxing Full Fight",
+      "published": "2026-11-30T11:00:36.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i3.ytimg.com/vi/baYZYLIAFsc/hqdefault.jpg",
+      "views": 36100,
+      "score": 8,
+      "rank": 40.18
     },
     {
       "id": "sqrSVvNe8wY",
@@ -1001,19 +1049,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/sqrSVvNe8wY/hqdefault.jpg",
       "views": 218308,
       "score": 8,
-      "rank": 40.19
-    },
-    {
-      "id": "DcfAYr_mbgU",
-      "title": "Masaaki Noiri vs. Mohammad Siasarani | ONE SAMURAI 4 | Kickboxing Full Fight",
-      "published": "2026-11-25T03:00:09.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i1.ytimg.com/vi/DcfAYr_mbgU/hqdefault.jpg",
-      "views": 73406,
-      "score": 8,
-      "rank": 40.15
+      "rank": 40.12
     },
     {
       "id": "nareF-_1eLQ",
@@ -1025,7 +1061,19 @@
       "thumbnail": "https://i3.ytimg.com/vi/nareF-_1eLQ/hqdefault.jpg",
       "views": 173781,
       "score": 8,
-      "rank": 40.13
+      "rank": 40.05
+    },
+    {
+      "id": "DcfAYr_mbgU",
+      "title": "Masaaki Noiri vs. Mohammad Siasarani | ONE SAMURAI 4 | Kickboxing Full Fight",
+      "published": "2026-11-25T03:00:09.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i1.ytimg.com/vi/DcfAYr_mbgU/hqdefault.jpg",
+      "views": 73406,
+      "score": 8,
+      "rank": 39.98
     },
     {
       "id": "0oxwfi2KGpo",
@@ -1037,7 +1085,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/0oxwfi2KGpo/hqdefault.jpg",
       "views": 217258,
       "score": 8,
-      "rank": 39.98
+      "rank": 39.92
     },
     {
       "id": "uI-16Z5c3Ds",
@@ -1049,7 +1097,19 @@
       "thumbnail": "https://i2.ytimg.com/vi/uI-16Z5c3Ds/hqdefault.jpg",
       "views": 230485,
       "score": 8,
-      "rank": 39.79
+      "rank": 39.74
+    },
+    {
+      "id": "Ghx-mXOHNXM",
+      "title": "Every Alex Pereira Knockout 🗿",
+      "published": "2026-12-08T15:00:01.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i4.ytimg.com/vi/Ghx-mXOHNXM/hqdefault.jpg",
+      "views": 34383,
+      "score": 5,
+      "rank": 39.72
     },
     {
       "id": "6lHdytk_BRg",
@@ -1061,7 +1121,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/6lHdytk_BRg/hqdefault.jpg",
       "views": 5712646,
       "score": 5,
-      "rank": 39.75
+      "rank": 39.69
     },
     {
       "id": "GoESD7rgXB0",
@@ -1073,7 +1133,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/GoESD7rgXB0/hqdefault.jpg",
       "views": 181961,
       "score": 8,
-      "rank": 39.67
+      "rank": 39.62
     },
     {
       "id": "9Cwxe1drovg",
@@ -1085,19 +1145,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/9Cwxe1drovg/hqdefault.jpg",
       "views": 173546,
       "score": 8,
-      "rank": 39.61
-    },
-    {
-      "id": "OtnjbmqneiI",
-      "title": "The Friendliest NIGHTMARE in MMA 😤🇲🇳 Enkh-Orgil Baatarkhuu’s INSANE Highlights",
-      "published": "2026-12-08T13:30:24.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i4.ytimg.com/vi/OtnjbmqneiI/hqdefault.jpg",
-      "views": 16696,
-      "score": 5,
-      "rank": 39.58
+      "rank": 39.56
     },
     {
       "id": "_iNG5R3eV8A",
@@ -1109,7 +1157,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/_iNG5R3eV8A/hqdefault.jpg",
       "views": 159739,
       "score": 8,
-      "rank": 39.46
+      "rank": 39.4
     },
     {
       "id": "KgReqGdgJEY",
@@ -1121,7 +1169,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/KgReqGdgJEY/hqdefault.jpg",
       "views": 61862,
       "score": 8,
-      "rank": 39.4
+      "rank": 39.26
     },
     {
       "id": "T7M33HIQIQg",
@@ -1133,7 +1181,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/T7M33HIQIQg/hqdefault.jpg",
       "views": 164867,
       "score": 8,
-      "rank": 39.26
+      "rank": 39.21
     },
     {
       "id": "VJ-qoJ-R4h0",
@@ -1145,19 +1193,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/VJ-qoJ-R4h0/hqdefault.jpg",
       "views": 49996,
       "score": 8,
-      "rank": 39.22
-    },
-    {
-      "id": "X4rEDw2myCg",
-      "title": "GREATEST PRIDE EVENT EVER | PRIDE 33 | FULL EVENT",
-      "published": "2026-11-29T05:28:00.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i1.ytimg.com/vi/X4rEDw2myCg/hqdefault.jpg",
-      "views": 2065605,
-      "score": 4,
-      "rank": 39.07
+      "rank": 39.06
     },
     {
       "id": "Hf78hEULSYE",
@@ -1169,7 +1205,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/Hf78hEULSYE/hqdefault.jpg",
       "views": 150064,
       "score": 8,
-      "rank": 39.03
+      "rank": 38.99
     },
     {
       "id": "08n1cUfer0Q",
@@ -1181,7 +1217,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/08n1cUfer0Q/hqdefault.jpg",
       "views": 142984,
       "score": 8,
-      "rank": 38.96
+      "rank": 38.92
     },
     {
       "id": "I7Ok8gY2--I",
@@ -1193,7 +1229,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/I7Ok8gY2--I/hqdefault.jpg",
       "views": 152097,
       "score": 8,
-      "rank": 38.96
+      "rank": 38.91
     },
     {
       "id": "0NJW8ynuNSc",
@@ -1205,7 +1241,19 @@
       "thumbnail": "https://i1.ytimg.com/vi/0NJW8ynuNSc/hqdefault.jpg",
       "views": 146878,
       "score": 8,
-      "rank": 38.94
+      "rank": 38.9
+    },
+    {
+      "id": "X4rEDw2myCg",
+      "title": "GREATEST PRIDE EVENT EVER | PRIDE 33 | FULL EVENT",
+      "published": "2026-11-29T05:28:00.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i1.ytimg.com/vi/X4rEDw2myCg/hqdefault.jpg",
+      "views": 2065605,
+      "score": 4,
+      "rank": 38.8
     },
     {
       "id": "tNxUWg4pYwY",
@@ -1217,31 +1265,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/tNxUWg4pYwY/hqdefault.jpg",
       "views": 64928,
       "score": 8,
-      "rank": 38.91
-    },
-    {
-      "id": "BkMf7KyTElE",
-      "title": "Charles vs Ginger Bread Man is finally over 🫪 #ufc335",
-      "published": "2026-12-09T17:45:03.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i3.ytimg.com/vi/BkMf7KyTElE/hqdefault.jpg",
-      "views": 30860,
-      "score": 3,
-      "rank": 38.87
-    },
-    {
-      "id": "wu69IvdP2LE",
-      "title": "THE BELGIAN BOMBER'S DEADLY GRIP! | Patrick Habirora v Omar El Dafrawy | Full Fight | PFL Dubai",
-      "published": "2026-11-28T17:00:38.000Z",
-      "source": "pfl",
-      "sourceName": "PFL",
-      "channel": "PFL MMA",
-      "thumbnail": "https://i4.ytimg.com/vi/wu69IvdP2LE/hqdefault.jpg",
-      "views": 19095,
-      "score": 8,
-      "rank": 38.76
+      "rank": 38.8
     },
     {
       "id": "-JFXknZQGPM",
@@ -1253,19 +1277,19 @@
       "thumbnail": "https://i2.ytimg.com/vi/-JFXknZQGPM/hqdefault.jpg",
       "views": 79027,
       "score": 8,
-      "rank": 38.75
+      "rank": 38.67
     },
     {
-      "id": "8UuPPhDc1Ds",
-      "title": "THE MAGOMEDSHARIPOV ERA BEGINS! | Khasan Magomedsharipov v Jonathan Quiroz | Full Fight",
-      "published": "2026-12-02T20:00:14.000Z",
-      "source": "bellator",
-      "sourceName": "Bellator",
-      "channel": "BellatorMMA",
-      "thumbnail": "https://i1.ytimg.com/vi/8UuPPhDc1Ds/hqdefault.jpg",
-      "views": 6913,
+      "id": "wu69IvdP2LE",
+      "title": "THE BELGIAN BOMBER'S DEADLY GRIP! | Patrick Habirora v Omar El Dafrawy | Full Fight | PFL Dubai",
+      "published": "2026-11-28T17:00:38.000Z",
+      "source": "pfl",
+      "sourceName": "PFL",
+      "channel": "PFL MMA",
+      "thumbnail": "https://i4.ytimg.com/vi/wu69IvdP2LE/hqdefault.jpg",
+      "views": 19095,
       "score": 8,
-      "rank": 38.71
+      "rank": 38.51
     },
     {
       "id": "4giQdUzamFM",
@@ -1277,19 +1301,19 @@
       "thumbnail": "https://i1.ytimg.com/vi/4giQdUzamFM/hqdefault.jpg",
       "views": 1612410,
       "score": 5,
-      "rank": 38.58
+      "rank": 38.47
     },
     {
-      "id": "2xQpIzrYQiI",
-      "title": "MAIN EVENT IS ON #ufcsaudiarabia",
-      "published": "2026-12-05T21:17:16.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i3.ytimg.com/vi/2xQpIzrYQiI/hqdefault.jpg",
-      "views": 179293,
-      "score": 4,
-      "rank": 38.49
+      "id": "OtnjbmqneiI",
+      "title": "The Friendliest NIGHTMARE in MMA 😤🇲🇳 Enkh-Orgil Baatarkhuu’s INSANE Highlights",
+      "published": "2026-12-08T13:30:24.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i4.ytimg.com/vi/OtnjbmqneiI/hqdefault.jpg",
+      "views": 16696,
+      "score": 5,
+      "rank": 38.38
     },
     {
       "id": "XsJ866SDwYU",
@@ -1301,7 +1325,19 @@
       "thumbnail": "https://i1.ytimg.com/vi/XsJ866SDwYU/hqdefault.jpg",
       "views": 86068,
       "score": 8,
-      "rank": 38.37
+      "rank": 38.32
+    },
+    {
+      "id": "8UuPPhDc1Ds",
+      "title": "THE MAGOMEDSHARIPOV ERA BEGINS! | Khasan Magomedsharipov v Jonathan Quiroz | Full Fight",
+      "published": "2026-12-02T20:00:14.000Z",
+      "source": "bellator",
+      "sourceName": "Bellator",
+      "channel": "BellatorMMA",
+      "thumbnail": "https://i1.ytimg.com/vi/8UuPPhDc1Ds/hqdefault.jpg",
+      "views": 6956,
+      "score": 8,
+      "rank": 38.3
     },
     {
       "id": "HyrPMazKOfw",
@@ -1311,9 +1347,9 @@
       "sourceName": "Bellator",
       "channel": "BellatorMMA",
       "thumbnail": "https://i1.ytimg.com/vi/HyrPMazKOfw/hqdefault.jpg",
-      "views": 66258,
+      "views": 66318,
       "score": 8,
-      "rank": 38.35
+      "rank": 38.28
     },
     {
       "id": "hLMr26bLVNg",
@@ -1323,33 +1359,9 @@
       "sourceName": "Bellator",
       "channel": "BellatorMMA",
       "thumbnail": "https://i1.ytimg.com/vi/hLMr26bLVNg/hqdefault.jpg",
-      "views": 21392,
+      "views": 21510,
       "score": 8,
-      "rank": 38.17
-    },
-    {
-      "id": "RpG9FpiKfe0",
-      "title": "ONE Friday Fights 181 | UNHINGED Highlights 🔥",
-      "published": "2026-12-05T10:00:01.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i3.ytimg.com/vi/RpG9FpiKfe0/hqdefault.jpg",
-      "views": 58050,
-      "score": 5,
-      "rank": 38.12
-    },
-    {
-      "id": "9Q1Nu5_iGco",
-      "title": "Worth their weight in GOLD ⚖️ Jonathan Di Bella vs. Wang Junguang is set for The Inner Circle 42!",
-      "published": "2026-12-10T10:16:05.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i2.ytimg.com/vi/9Q1Nu5_iGco/hqdefault.jpg",
-      "views": 7254,
-      "score": 3,
-      "rank": 38.06
+      "rank": 38
     },
     {
       "id": "M2oEki8L51c",
@@ -1361,7 +1373,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/M2oEki8L51c/hqdefault.jpg",
       "views": 66261,
       "score": 8,
-      "rank": 38.04
+      "rank": 37.98
     },
     {
       "id": "_zN_XNdlwDo",
@@ -1373,19 +1385,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/_zN_XNdlwDo/hqdefault.jpg",
       "views": 44322,
       "score": 8,
-      "rank": 38
-    },
-    {
-      "id": "a2UBXX_W_sw",
-      "title": "Porazím největší jméno OKTAGONu! JOTKO chce v O2 areně zničit MURADOVA! | JOTKO vs. MURADOV",
-      "published": "2026-12-08T15:00:38.000Z",
-      "source": "oktagon",
-      "sourceName": "OKTAGON",
-      "channel": "OKTAGON CZSK",
-      "thumbnail": "https://i2.ytimg.com/vi/a2UBXX_W_sw/hqdefault.jpg",
-      "views": 61404,
-      "score": 3,
-      "rank": 37.94
+      "rank": 37.9
     },
     {
       "id": "A6daeupB33A",
@@ -1397,7 +1397,19 @@
       "thumbnail": "https://i2.ytimg.com/vi/A6daeupB33A/hqdefault.jpg",
       "views": 79301,
       "score": 8,
-      "rank": 37.88
+      "rank": 37.84
+    },
+    {
+      "id": "2xQpIzrYQiI",
+      "title": "MAIN EVENT IS ON #ufcsaudiarabia",
+      "published": "2026-12-05T21:17:16.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i3.ytimg.com/vi/2xQpIzrYQiI/hqdefault.jpg",
+      "views": 179293,
+      "score": 4,
+      "rank": 37.8
     },
     {
       "id": "x8Eu96jQs3k",
@@ -1407,9 +1419,9 @@
       "sourceName": "Bellator",
       "channel": "BellatorMMA",
       "thumbnail": "https://i1.ytimg.com/vi/x8Eu96jQs3k/hqdefault.jpg",
-      "views": 53812,
+      "views": 53888,
       "score": 8,
-      "rank": 37.82
+      "rank": 37.75
     },
     {
       "id": "E7W71jnltKI",
@@ -1421,7 +1433,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/E7W71jnltKI/hqdefault.jpg",
       "views": 61567,
       "score": 8,
-      "rank": 37.79
+      "rank": 37.74
     },
     {
       "id": "mejDRPxhBSA",
@@ -1433,7 +1445,19 @@
       "thumbnail": "https://i2.ytimg.com/vi/mejDRPxhBSA/hqdefault.jpg",
       "views": 16892,
       "score": 8,
-      "rank": 37.78
+      "rank": 37.59
+    },
+    {
+      "id": "RpG9FpiKfe0",
+      "title": "ONE Friday Fights 181 | UNHINGED Highlights 🔥",
+      "published": "2026-12-05T10:00:01.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i3.ytimg.com/vi/RpG9FpiKfe0/hqdefault.jpg",
+      "views": 58050,
+      "score": 5,
+      "rank": 37.49
     },
     {
       "id": "bEyUsbEHb_4",
@@ -1445,7 +1469,19 @@
       "thumbnail": "https://i3.ytimg.com/vi/bEyUsbEHb_4/hqdefault.jpg",
       "views": 54321,
       "score": 8,
-      "rank": 37.3
+      "rank": 37.26
+    },
+    {
+      "id": "BkMf7KyTElE",
+      "title": "Charles vs Ginger Bread Man is finally over 🫪 #ufc335",
+      "published": "2026-12-09T17:45:03.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i3.ytimg.com/vi/BkMf7KyTElE/hqdefault.jpg",
+      "views": 30860,
+      "score": 3,
+      "rank": 37.24
     },
     {
       "id": "39BbjZ0Eh70",
@@ -1457,7 +1493,19 @@
       "thumbnail": "https://i4.ytimg.com/vi/39BbjZ0Eh70/hqdefault.jpg",
       "views": 553784,
       "score": 5,
-      "rank": 37.05
+      "rank": 36.92
+    },
+    {
+      "id": "a2UBXX_W_sw",
+      "title": "Porazím největší jméno OKTAGONu! JOTKO chce v O2 areně zničit MURADOVA! | JOTKO vs. MURADOV",
+      "published": "2026-12-08T15:00:38.000Z",
+      "source": "oktagon",
+      "sourceName": "OKTAGON",
+      "channel": "OKTAGON CZSK",
+      "thumbnail": "https://i2.ytimg.com/vi/a2UBXX_W_sw/hqdefault.jpg",
+      "views": 61404,
+      "score": 3,
+      "rank": 36.72
     },
     {
       "id": "oRNp4WsG7OM",
@@ -1469,19 +1517,19 @@
       "thumbnail": "https://i4.ytimg.com/vi/oRNp4WsG7OM/hqdefault.jpg",
       "views": 29229,
       "score": 8,
-      "rank": 36.57
+      "rank": 36.51
     },
     {
-      "id": "CqKXEmqXDkM",
-      "title": "Finish STRONG 👊 Kumanthong drops Berkbarn with seconds to go in Round 2!",
-      "published": "2026-12-04T14:45:03.000Z",
+      "id": "9Q1Nu5_iGco",
+      "title": "Worth their weight in GOLD ⚖️ Jonathan Di Bella vs. Wang Junguang is set for The Inner Circle 42!",
+      "published": "2026-12-10T10:16:05.000Z",
       "source": "one",
       "sourceName": "ONE Championship",
       "channel": "ONE Championship",
-      "thumbnail": "https://i4.ytimg.com/vi/CqKXEmqXDkM/hqdefault.jpg",
-      "views": 8450,
-      "score": 6,
-      "rank": 36.16
+      "thumbnail": "https://i2.ytimg.com/vi/9Q1Nu5_iGco/hqdefault.jpg",
+      "views": 7254,
+      "score": 3,
+      "rank": 36.06
     },
     {
       "id": "3y3aS1DTQEs",
@@ -1493,7 +1541,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/3y3aS1DTQEs/hqdefault.jpg",
       "views": 537,
       "score": 11,
-      "rank": 36.08
+      "rank": 36
     },
     {
       "id": "3gtZoRo3dRI",
@@ -1505,7 +1553,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/3gtZoRo3dRI/hqdefault.jpg",
       "views": 27078,
       "score": 8,
-      "rank": 35.99
+      "rank": 35.95
     },
     {
       "id": "g2ofTzS48v4",
@@ -1517,43 +1565,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/g2ofTzS48v4/hqdefault.jpg",
       "views": 23660,
       "score": 8,
-      "rank": 35.97
-    },
-    {
-      "id": "Qucdnze1jhU",
-      "title": "This Guy Is The Definition Of SPEED ⚡️🥊 Jonathan Di Bella’s Full Fights",
-      "published": "2026-12-10T03:00:16.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i2.ytimg.com/vi/Qucdnze1jhU/hqdefault.jpg",
-      "views": 333,
-      "score": 5,
       "rank": 35.92
-    },
-    {
-      "id": "qBuMZzRxxGk",
-      "title": "Adesanya vs Kopylov!!! 🔥 #ufcsaudiarabia",
-      "published": "2026-12-04T13:49:09.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i2.ytimg.com/vi/qBuMZzRxxGk/hqdefault.jpg",
-      "views": 224820,
-      "score": 3,
-      "rank": 35.83
-    },
-    {
-      "id": "mnQxuJ9qoGg",
-      "title": "PFL's Most Dominant Performances | Full Fight Compilation",
-      "published": "2026-11-19T20:00:13.000Z",
-      "source": "pfl",
-      "sourceName": "PFL",
-      "channel": "PFL MMA",
-      "thumbnail": "https://i2.ytimg.com/vi/mnQxuJ9qoGg/hqdefault.jpg",
-      "views": 10284,
-      "score": 8,
-      "rank": 35.81
     },
     {
       "id": "mFoytFSRVQY",
@@ -1565,7 +1577,31 @@
       "thumbnail": "https://i2.ytimg.com/vi/mFoytFSRVQY/hqdefault.jpg",
       "views": 24773,
       "score": 8,
-      "rank": 35.8
+      "rank": 35.76
+    },
+    {
+      "id": "mnQxuJ9qoGg",
+      "title": "PFL's Most Dominant Performances | Full Fight Compilation",
+      "published": "2026-11-19T20:00:13.000Z",
+      "source": "pfl",
+      "sourceName": "PFL",
+      "channel": "PFL MMA",
+      "thumbnail": "https://i2.ytimg.com/vi/mnQxuJ9qoGg/hqdefault.jpg",
+      "views": 10284,
+      "score": 8,
+      "rank": 35.69
+    },
+    {
+      "id": "CqKXEmqXDkM",
+      "title": "Finish STRONG 👊 Kumanthong drops Berkbarn with seconds to go in Round 2!",
+      "published": "2026-12-04T14:45:03.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i4.ytimg.com/vi/CqKXEmqXDkM/hqdefault.jpg",
+      "views": 8450,
+      "score": 6,
+      "rank": 35.61
     },
     {
       "id": "7Nb9yZtm69Y",
@@ -1577,7 +1613,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/7Nb9yZtm69Y/hqdefault.jpg",
       "views": 14531,
       "score": 8,
-      "rank": 35.61
+      "rank": 35.54
     },
     {
       "id": "1BmyjCYNjJA",
@@ -1589,19 +1625,19 @@
       "thumbnail": "https://i2.ytimg.com/vi/1BmyjCYNjJA/hqdefault.jpg",
       "views": 30313,
       "score": 7,
-      "rank": 35.51
+      "rank": 35.4
     },
     {
-      "id": "MVpss1cL3j0",
-      "title": "박준용 vs 이스마일 나우르디예프 | 풀 파이트 | UFC Saudi",
-      "published": "2026-12-02T23:00:22.000Z",
+      "id": "qBuMZzRxxGk",
+      "title": "Adesanya vs Kopylov!!! 🔥 #ufcsaudiarabia",
+      "published": "2026-12-04T13:49:09.000Z",
       "source": "ufc",
       "sourceName": "UFC",
       "channel": "UFC",
-      "thumbnail": "https://i2.ytimg.com/vi/MVpss1cL3j0/hqdefault.jpg",
-      "views": 324623,
+      "thumbnail": "https://i2.ytimg.com/vi/qBuMZzRxxGk/hqdefault.jpg",
+      "views": 224820,
       "score": 3,
-      "rank": 35.46
+      "rank": 35.29
     },
     {
       "id": "QX5_tMVAE_E",
@@ -1613,7 +1649,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/QX5_tMVAE_E/hqdefault.jpg",
       "views": 33,
       "score": 13,
-      "rank": 35.28
+      "rank": 35.2
     },
     {
       "id": "9rucZvB8nKs",
@@ -1625,7 +1661,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/9rucZvB8nKs/hqdefault.jpg",
       "views": 323,
       "score": 11,
-      "rank": 35.2
+      "rank": 35.12
     },
     {
       "id": "TM_Wm7vutcs",
@@ -1637,7 +1673,19 @@
       "thumbnail": "https://i1.ytimg.com/vi/TM_Wm7vutcs/hqdefault.jpg",
       "views": 12399,
       "score": 8,
-      "rank": 35.18
+      "rank": 35.12
+    },
+    {
+      "id": "MVpss1cL3j0",
+      "title": "박준용 vs 이스마일 나우르디예프 | 풀 파이트 | UFC Saudi",
+      "published": "2026-12-02T23:00:22.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i2.ytimg.com/vi/MVpss1cL3j0/hqdefault.jpg",
+      "views": 324623,
+      "score": 3,
+      "rank": 35.03
     },
     {
       "id": "i7giN6ImChI",
@@ -1649,43 +1697,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/i7giN6ImChI/hqdefault.jpg",
       "views": 329819,
       "score": 3,
-      "rank": 34.98
-    },
-    {
-      "id": "VCBTURKG7hw",
-      "title": "Salsa time 🕺 Who’s got better moves? Johan Ghazali vs. Johan Estupinan II at The Inner Circle 42!",
-      "published": "2026-12-08T20:00:29.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i3.ytimg.com/vi/VCBTURKG7hw/hqdefault.jpg",
-      "views": 8678,
-      "score": 3,
-      "rank": 34.89
-    },
-    {
-      "id": "-cdGVCkUMG4",
-      "title": "400+ Pro Fights 🤯 When Fighting Becomes Instinct | Prajanchai’s LEGENDARY Highlights",
-      "published": "2026-12-03T03:00:21.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i2.ytimg.com/vi/-cdGVCkUMG4/hqdefault.jpg",
-      "views": 20766,
-      "score": 5,
-      "rank": 34.78
-    },
-    {
-      "id": "gHfCppJVECs",
-      "title": "Uran finishes Gnizditskiy #ufcsaudiarabia",
-      "published": "2026-12-05T18:07:53.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i4.ytimg.com/vi/gHfCppJVECs/hqdefault.jpg",
-      "views": 20378,
-      "score": 4,
-      "rank": 34.59
+      "rank": 34.61
     },
     {
       "id": "mundnNV_LMg",
@@ -1697,7 +1709,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/mundnNV_LMg/hqdefault.jpg",
       "views": 6999,
       "score": 8,
-      "rank": 34.55
+      "rank": 34.47
     },
     {
       "id": "3i0j58jgBko",
@@ -1709,19 +1721,43 @@
       "thumbnail": "https://i4.ytimg.com/vi/3i0j58jgBko/hqdefault.jpg",
       "views": 10678,
       "score": 8,
-      "rank": 34.46
+      "rank": 34.41
     },
     {
-      "id": "N0GvF16mfPs",
-      "title": "FOUR CHAMPIONS. ONE NIGHT. ALL OR NOTHING! | PFL MENA 4: 2025 Finals | Full Main Card",
-      "published": "2026-12-05T20:00:12.000Z",
-      "source": "pfl",
-      "sourceName": "PFL",
-      "channel": "PFL MMA",
-      "thumbnail": "https://i3.ytimg.com/vi/N0GvF16mfPs/hqdefault.jpg",
-      "views": 51664,
-      "score": 3,
-      "rank": 34.28
+      "id": "-cdGVCkUMG4",
+      "title": "400+ Pro Fights 🤯 When Fighting Becomes Instinct | Prajanchai’s LEGENDARY Highlights",
+      "published": "2026-12-03T03:00:21.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i2.ytimg.com/vi/-cdGVCkUMG4/hqdefault.jpg",
+      "views": 20766,
+      "score": 5,
+      "rank": 34.34
+    },
+    {
+      "id": "Qucdnze1jhU",
+      "title": "This Guy Is The Definition Of SPEED ⚡️🥊 Jonathan Di Bella’s Full Fights",
+      "published": "2026-12-10T03:00:16.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i2.ytimg.com/vi/Qucdnze1jhU/hqdefault.jpg",
+      "views": 333,
+      "score": 5,
+      "rank": 34.1
+    },
+    {
+      "id": "gHfCppJVECs",
+      "title": "Uran finishes Gnizditskiy #ufcsaudiarabia",
+      "published": "2026-12-05T18:07:53.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i4.ytimg.com/vi/gHfCppJVECs/hqdefault.jpg",
+      "views": 20378,
+      "score": 4,
+      "rank": 33.92
     },
     {
       "id": "XpK7i26KFrw",
@@ -1733,7 +1769,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/XpK7i26KFrw/hqdefault.jpg",
       "views": 36246,
       "score": 5,
-      "rank": 34.14
+      "rank": 33.87
     },
     {
       "id": "2_EEPH7SU-0",
@@ -1745,31 +1781,31 @@
       "thumbnail": "https://i3.ytimg.com/vi/2_EEPH7SU-0/hqdefault.jpg",
       "views": 41510,
       "score": 5,
-      "rank": 34.06
+      "rank": 33.81
     },
     {
-      "id": "cuypmvIe9v0",
-      "title": "PFL's Most DOMINANT Fighters | Dakota Ditcheva, Usman Nurmagomedov & MORE | Full Fight Compilation",
-      "published": "2026-10-31T15:00:17.000Z",
+      "id": "VCBTURKG7hw",
+      "title": "Salsa time 🕺 Who’s got better moves? Johan Ghazali vs. Johan Estupinan II at The Inner Circle 42!",
+      "published": "2026-12-08T20:00:29.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i3.ytimg.com/vi/VCBTURKG7hw/hqdefault.jpg",
+      "views": 8678,
+      "score": 3,
+      "rank": 33.61
+    },
+    {
+      "id": "N0GvF16mfPs",
+      "title": "FOUR CHAMPIONS. ONE NIGHT. ALL OR NOTHING! | PFL MENA 4: 2025 Finals | Full Main Card",
+      "published": "2026-12-05T20:00:12.000Z",
       "source": "pfl",
       "sourceName": "PFL",
       "channel": "PFL MMA",
-      "thumbnail": "https://i4.ytimg.com/vi/cuypmvIe9v0/hqdefault.jpg",
-      "views": 9053,
-      "score": 8,
-      "rank": 34.01
-    },
-    {
-      "id": "V1ZF4sL5dgY",
-      "title": "UFC BJJ 14: Tackett vs. Wojcik | First 2 Matches",
-      "published": "2026-12-04T01:52:52.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i3.ytimg.com/vi/V1ZF4sL5dgY/hqdefault.jpg",
-      "views": 84025,
+      "thumbnail": "https://i3.ytimg.com/vi/N0GvF16mfPs/hqdefault.jpg",
+      "views": 51664,
       "score": 3,
-      "rank": 33.78
+      "rank": 33.6
     },
     {
       "id": "mUKBT9jY--w",
@@ -1781,7 +1817,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/mUKBT9jY--w/hqdefault.jpg",
       "views": 208300,
       "score": 4,
-      "rank": 33.72
+      "rank": 33.57
     },
     {
       "id": "4_5cYhBIkSQ",
@@ -1793,7 +1829,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/4_5cYhBIkSQ/hqdefault.jpg",
       "views": 3794,
       "score": 8,
-      "rank": 33.48
+      "rank": 33.4
     },
     {
       "id": "bkgCJ_AFD-E",
@@ -1805,7 +1841,19 @@
       "thumbnail": "https://i3.ytimg.com/vi/bkgCJ_AFD-E/hqdefault.jpg",
       "views": 4251,
       "score": 8,
-      "rank": 33.4
+      "rank": 33.34
+    },
+    {
+      "id": "V1ZF4sL5dgY",
+      "title": "UFC BJJ 14: Tackett vs. Wojcik | First 2 Matches",
+      "published": "2026-12-04T01:52:52.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i3.ytimg.com/vi/V1ZF4sL5dgY/hqdefault.jpg",
+      "views": 84025,
+      "score": 3,
+      "rank": 33.28
     },
     {
       "id": "UpvAaLPzcB0",
@@ -1817,19 +1865,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/UpvAaLPzcB0/hqdefault.jpg",
       "views": 4128,
       "score": 8,
-      "rank": 33.19
-    },
-    {
-      "id": "4NzlxfGmh34",
-      "title": "Main event MADNESS 🧨 Petsangwan slugs it out with Jomhod in the final minute!",
-      "published": "2026-12-04T16:29:42.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i1.ytimg.com/vi/4NzlxfGmh34/hqdefault.jpg",
-      "views": 14656,
-      "score": 4,
-      "rank": 33.17
+      "rank": 33.13
     },
     {
       "id": "AW0aPAwcQMk",
@@ -1841,7 +1877,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/AW0aPAwcQMk/hqdefault.jpg",
       "views": 5221,
       "score": 7,
-      "rank": 33.1
+      "rank": 32.96
     },
     {
       "id": "B1MvuxntOFE",
@@ -1853,7 +1889,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/B1MvuxntOFE/hqdefault.jpg",
       "views": 29674,
       "score": 6,
-      "rank": 32.94
+      "rank": 32.87
     },
     {
       "id": "W601M1HAVPU",
@@ -1865,19 +1901,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/W601M1HAVPU/hqdefault.jpg",
       "views": 2712,
       "score": 8,
-      "rank": 32.89
-    },
-    {
-      "id": "t18lfq8jRQo",
-      "title": "TWO TITLES. TWO TOURNAMENT FINALS. | Bellator 97 | Full Event",
-      "published": "2026-11-29T20:00:30.000Z",
-      "source": "bellator",
-      "sourceName": "Bellator",
-      "channel": "BellatorMMA",
-      "thumbnail": "https://i1.ytimg.com/vi/t18lfq8jRQo/hqdefault.jpg",
-      "views": 50658,
-      "score": 4,
-      "rank": 32.84
+      "rank": 32.81
     },
     {
       "id": "EpOu9mi9Rgo",
@@ -1889,19 +1913,31 @@
       "thumbnail": "https://i2.ytimg.com/vi/EpOu9mi9Rgo/hqdefault.jpg",
       "views": 819778,
       "score": 3,
-      "rank": 32.73
+      "rank": 32.65
     },
     {
-      "id": "VvQCKOmRmvQ",
-      "title": "He was seeing STARS 😵‍💫 Witness the jaw-dropping finish to Muangthai and Kongsuk!",
-      "published": "2026-11-29T11:00:02.000Z",
+      "id": "4NzlxfGmh34",
+      "title": "Main event MADNESS 🧨 Petsangwan slugs it out with Jomhod in the final minute!",
+      "published": "2026-12-04T16:29:42.000Z",
       "source": "one",
       "sourceName": "ONE Championship",
       "channel": "ONE Championship",
-      "thumbnail": "https://i3.ytimg.com/vi/VvQCKOmRmvQ/hqdefault.jpg",
-      "views": 50191,
+      "thumbnail": "https://i1.ytimg.com/vi/4NzlxfGmh34/hqdefault.jpg",
+      "views": 14656,
       "score": 4,
-      "rank": 32.69
+      "rank": 32.61
+    },
+    {
+      "id": "t18lfq8jRQo",
+      "title": "TWO TITLES. TWO TOURNAMENT FINALS. | Bellator 97 | Full Event",
+      "published": "2026-11-29T20:00:30.000Z",
+      "source": "bellator",
+      "sourceName": "Bellator",
+      "channel": "BellatorMMA",
+      "thumbnail": "https://i1.ytimg.com/vi/t18lfq8jRQo/hqdefault.jpg",
+      "views": 50720,
+      "score": 4,
+      "rank": 32.56
     },
     {
       "id": "2S0fGbij76w",
@@ -1913,7 +1949,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/2S0fGbij76w/hqdefault.jpg",
       "views": 2332,
       "score": 8,
-      "rank": 32.62
+      "rank": 32.54
     },
     {
       "id": "XfgPctvIFiM",
@@ -1925,31 +1961,19 @@
       "thumbnail": "https://i1.ytimg.com/vi/XfgPctvIFiM/hqdefault.jpg",
       "views": 667233,
       "score": 3,
-      "rank": 32.54
+      "rank": 32.46
     },
     {
-      "id": "l4aAWXOqKmY",
-      "title": "Fuga is FOR REAL 💯 The Japanese star KOs Efe Caliskan in Round 2 of his ONE debut! 🇯🇵",
-      "published": "2026-11-27T14:30:06.000Z",
+      "id": "VvQCKOmRmvQ",
+      "title": "He was seeing STARS 😵‍💫 Witness the jaw-dropping finish to Muangthai and Kongsuk!",
+      "published": "2026-11-29T11:00:02.000Z",
       "source": "one",
       "sourceName": "ONE Championship",
       "channel": "ONE Championship",
-      "thumbnail": "https://i1.ytimg.com/vi/l4aAWXOqKmY/hqdefault.jpg",
-      "views": 5858,
-      "score": 6,
-      "rank": 32.38
-    },
-    {
-      "id": "3zVvVM8Pv2U",
-      "title": "Power Slap 28: Singh vs. Perez Prelims | December 3rd",
-      "published": "2026-12-03T16:26:14.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i4.ytimg.com/vi/3zVvVM8Pv2U/hqdefault.jpg",
-      "views": 42925,
-      "score": 3,
-      "rank": 32.37
+      "thumbnail": "https://i3.ytimg.com/vi/VvQCKOmRmvQ/hqdefault.jpg",
+      "views": 50191,
+      "score": 4,
+      "rank": 32.42
     },
     {
       "id": "wiL6peY91xk",
@@ -1961,19 +1985,19 @@
       "thumbnail": "https://i4.ytimg.com/vi/wiL6peY91xk/hqdefault.jpg",
       "views": 46206,
       "score": 5,
-      "rank": 32.36
+      "rank": 32.25
     },
     {
-      "id": "mE6p7KFirPU",
-      "title": "Garry vs Prates was a BANGER #ufcshorts",
-      "published": "2026-12-02T17:00:09.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i2.ytimg.com/vi/mE6p7KFirPU/hqdefault.jpg",
-      "views": 58127,
-      "score": 3,
-      "rank": 32.34
+      "id": "l4aAWXOqKmY",
+      "title": "Fuga is FOR REAL 💯 The Japanese star KOs Efe Caliskan in Round 2 of his ONE debut! 🇯🇵",
+      "published": "2026-11-27T14:30:06.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i1.ytimg.com/vi/l4aAWXOqKmY/hqdefault.jpg",
+      "views": 5858,
+      "score": 6,
+      "rank": 32.16
     },
     {
       "id": "vs7IJBuUwHk",
@@ -1985,7 +2009,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/vs7IJBuUwHk/hqdefault.jpg",
       "views": 177294,
       "score": 4,
-      "rank": 32.16
+      "rank": 32.08
     },
     {
       "id": "FUudXeytZzE",
@@ -1997,43 +2021,19 @@
       "thumbnail": "https://i3.ytimg.com/vi/FUudXeytZzE/hqdefault.jpg",
       "views": 73802,
       "score": 5,
-      "rank": 32.08
+      "rank": 32.03
     },
     {
-      "id": "DSGCMCD7cEM",
-      "title": "BEAUTIFUL KNEE KNOCKOUT #ufcqatar",
-      "published": "2026-11-21T15:19:39.000Z",
+      "id": "mE6p7KFirPU",
+      "title": "Garry vs Prates was a BANGER #ufcshorts",
+      "published": "2026-12-02T17:00:09.000Z",
       "source": "ufc",
       "sourceName": "UFC",
       "channel": "UFC",
-      "thumbnail": "https://i1.ytimg.com/vi/DSGCMCD7cEM/hqdefault.jpg",
-      "views": 31357,
-      "score": 5,
-      "rank": 32.02
-    },
-    {
-      "id": "ocfWeGKs8z8",
-      "title": "Absolute WARRIORS 👏 Petsangwan defeats Jomhod by split decision in an EPIC main event!",
-      "published": "2026-12-04T16:42:50.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i4.ytimg.com/vi/ocfWeGKs8z8/hqdefault.jpg",
-      "views": 7493,
-      "score": 4,
-      "rank": 32.01
-    },
-    {
-      "id": "sg7JwNFrXAw",
-      "title": "CLEAN FINISH FOR BRENER #ufcsaudiarabia",
-      "published": "2026-12-05T17:29:13.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i4.ytimg.com/vi/sg7JwNFrXAw/hqdefault.jpg",
-      "views": 4625,
-      "score": 4,
-      "rank": 31.99
+      "thumbnail": "https://i2.ytimg.com/vi/mE6p7KFirPU/hqdefault.jpg",
+      "views": 58127,
+      "score": 3,
+      "rank": 31.93
     },
     {
       "id": "IcAJ5q-0mxs",
@@ -2045,19 +2045,31 @@
       "thumbnail": "https://i2.ytimg.com/vi/IcAJ5q-0mxs/hqdefault.jpg",
       "views": 171617,
       "score": 4,
-      "rank": 31.99
+      "rank": 31.92
     },
     {
-      "id": "vpSnkkWoyRI",
-      "title": "this Pereira knockout with no commentary 😮 #ufc335",
-      "published": "2026-11-26T17:15:11.000Z",
+      "id": "3zVvVM8Pv2U",
+      "title": "Power Slap 28: Singh vs. Perez Prelims | December 3rd",
+      "published": "2026-12-03T16:26:14.000Z",
       "source": "ufc",
       "sourceName": "UFC",
       "channel": "UFC",
-      "thumbnail": "https://i3.ytimg.com/vi/vpSnkkWoyRI/hqdefault.jpg",
-      "views": 165159,
+      "thumbnail": "https://i4.ytimg.com/vi/3zVvVM8Pv2U/hqdefault.jpg",
+      "views": 42925,
       "score": 3,
-      "rank": 31.94
+      "rank": 31.89
+    },
+    {
+      "id": "DSGCMCD7cEM",
+      "title": "BEAUTIFUL KNEE KNOCKOUT #ufcqatar",
+      "published": "2026-11-21T15:19:39.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i1.ytimg.com/vi/DSGCMCD7cEM/hqdefault.jpg",
+      "views": 31357,
+      "score": 5,
+      "rank": 31.89
     },
     {
       "id": "tBzzFaj_luI",
@@ -2069,7 +2081,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/tBzzFaj_luI/hqdefault.jpg",
       "views": 163899,
       "score": 4,
-      "rank": 31.91
+      "rank": 31.84
     },
     {
       "id": "C-bYZo3oOuo",
@@ -2081,31 +2093,19 @@
       "thumbnail": "https://i4.ytimg.com/vi/C-bYZo3oOuo/hqdefault.jpg",
       "views": 29015,
       "score": 5,
-      "rank": 31.89
+      "rank": 31.76
     },
     {
-      "id": "Y2IOSj9PpmQ",
-      "title": "Nolan finishes Moicano #ufcvegas123",
-      "published": "2026-11-01T02:48:37.000Z",
+      "id": "vpSnkkWoyRI",
+      "title": "this Pereira knockout with no commentary 😮 #ufc335",
+      "published": "2026-11-26T17:15:11.000Z",
       "source": "ufc",
       "sourceName": "UFC",
       "channel": "UFC",
-      "thumbnail": "https://i2.ytimg.com/vi/Y2IOSj9PpmQ/hqdefault.jpg",
-      "views": 259117,
-      "score": 4,
-      "rank": 31.86
-    },
-    {
-      "id": "1k26hBLv6sA",
-      "title": "November's fastest finish ⏱️ Ryugo Takeuchi stopped Brandon Hashimoto in just 23 seconds!",
-      "published": "2026-12-03T10:00:20.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i2.ytimg.com/vi/1k26hBLv6sA/hqdefault.jpg",
-      "views": 10576,
-      "score": 4,
-      "rank": 31.77
+      "thumbnail": "https://i3.ytimg.com/vi/vpSnkkWoyRI/hqdefault.jpg",
+      "views": 165159,
+      "score": 3,
+      "rank": 31.74
     },
     {
       "id": "klI1N_HY84E",
@@ -2117,55 +2117,43 @@
       "thumbnail": "https://i4.ytimg.com/vi/klI1N_HY84E/hqdefault.jpg",
       "views": 31398,
       "score": 5,
-      "rank": 31.73
-    },
-    {
-      "id": "m9WISjQj1Pk",
-      "title": "Four straight 🔥 Petmuangsri beats Gingsanglek by SD! TIC 41 main event NEXT at live.onefc.com!",
-      "published": "2026-12-04T13:07:20.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i2.ytimg.com/vi/m9WISjQj1Pk/hqdefault.jpg",
-      "views": 6366,
-      "score": 4,
       "rank": 31.62
     },
     {
-      "id": "KKGLFZIExyQ",
-      "title": "Uran Satybaldiev with the finish! #ufcsaudiarabia",
-      "published": "2026-12-05T18:04:51.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i4.ytimg.com/vi/KKGLFZIExyQ/hqdefault.jpg",
-      "views": 3344,
+      "id": "ocfWeGKs8z8",
+      "title": "Absolute WARRIORS 👏 Petsangwan defeats Jomhod by split decision in an EPIC main event!",
+      "published": "2026-12-04T16:42:50.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i4.ytimg.com/vi/ocfWeGKs8z8/hqdefault.jpg",
+      "views": 7493,
       "score": 4,
       "rank": 31.45
     },
     {
-      "id": "IgyvnsxJcig",
-      "title": "THE GREATEST SUBMISSIONS OF ALL TIME",
-      "published": "2026-12-01T23:09:06.000Z",
+      "id": "sg7JwNFrXAw",
+      "title": "CLEAN FINISH FOR BRENER #ufcsaudiarabia",
+      "published": "2026-12-05T17:29:13.000Z",
       "source": "ufc",
       "sourceName": "UFC",
       "channel": "UFC",
-      "thumbnail": "https://i2.ytimg.com/vi/IgyvnsxJcig/hqdefault.jpg",
-      "views": 4039,
-      "score": 5,
+      "thumbnail": "https://i4.ytimg.com/vi/sg7JwNFrXAw/hqdefault.jpg",
+      "views": 4625,
+      "score": 4,
       "rank": 31.33
     },
     {
-      "id": "21nycNhdjAc",
-      "title": "Šok ohledně pravidel! Rvačka místo rande? | HÁLA vs. LENGÁL | Face to Face",
-      "published": "2026-11-26T15:59:56.000Z",
-      "source": "oktagon",
-      "sourceName": "OKTAGON",
-      "channel": "OKTAGON CZSK",
-      "thumbnail": "https://i3.ytimg.com/vi/21nycNhdjAc/hqdefault.jpg",
-      "views": 112514,
-      "score": 3,
-      "rank": 31.26
+      "id": "1k26hBLv6sA",
+      "title": "November's fastest finish ⏱️ Ryugo Takeuchi stopped Brandon Hashimoto in just 23 seconds!",
+      "published": "2026-12-03T10:00:20.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i2.ytimg.com/vi/1k26hBLv6sA/hqdefault.jpg",
+      "views": 10576,
+      "score": 4,
+      "rank": 31.32
     },
     {
       "id": "H7V_YLP-TgM",
@@ -2177,7 +2165,31 @@
       "thumbnail": "https://i1.ytimg.com/vi/H7V_YLP-TgM/hqdefault.jpg",
       "views": 274644,
       "score": 3,
-      "rank": 31.24
+      "rank": 31.15
+    },
+    {
+      "id": "m9WISjQj1Pk",
+      "title": "Four straight 🔥 Petmuangsri beats Gingsanglek by SD! TIC 41 main event NEXT at live.onefc.com!",
+      "published": "2026-12-04T13:07:20.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i2.ytimg.com/vi/m9WISjQj1Pk/hqdefault.jpg",
+      "views": 6366,
+      "score": 4,
+      "rank": 31.08
+    },
+    {
+      "id": "21nycNhdjAc",
+      "title": "Šok ohledně pravidel! Rvačka místo rande? | HÁLA vs. LENGÁL | Face to Face",
+      "published": "2026-11-26T15:59:56.000Z",
+      "source": "oktagon",
+      "sourceName": "OKTAGON",
+      "channel": "OKTAGON CZSK",
+      "thumbnail": "https://i3.ytimg.com/vi/21nycNhdjAc/hqdefault.jpg",
+      "views": 112514,
+      "score": 3,
+      "rank": 31.06
     },
     {
       "id": "puSeQsf8x4o",
@@ -2189,7 +2201,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/puSeQsf8x4o/hqdefault.jpg",
       "views": 259854,
       "score": 3,
-      "rank": 31.14
+      "rank": 31.04
     },
     {
       "id": "OLnAwibjH74",
@@ -2201,7 +2213,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/OLnAwibjH74/hqdefault.jpg",
       "views": 26121,
       "score": 5,
-      "rank": 31.13
+      "rank": 31.03
     },
     {
       "id": "88OFpAJBjho",
@@ -2213,7 +2225,19 @@
       "thumbnail": "https://i1.ytimg.com/vi/88OFpAJBjho/hqdefault.jpg",
       "views": 100322,
       "score": 4,
-      "rank": 31.05
+      "rank": 30.98
+    },
+    {
+      "id": "IgyvnsxJcig",
+      "title": "THE GREATEST SUBMISSIONS OF ALL TIME",
+      "published": "2026-12-01T23:09:06.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i2.ytimg.com/vi/IgyvnsxJcig/hqdefault.jpg",
+      "views": 4039,
+      "score": 5,
+      "rank": 30.96
     },
     {
       "id": "CMG7AkBaOAk",
@@ -2223,9 +2247,9 @@
       "sourceName": "Bellator",
       "channel": "BellatorMMA",
       "thumbnail": "https://i4.ytimg.com/vi/CMG7AkBaOAk/hqdefault.jpg",
-      "views": 48974,
+      "views": 49050,
       "score": 4,
-      "rank": 30.97
+      "rank": 30.83
     },
     {
       "id": "mXtmAVcA_Hc",
@@ -2237,7 +2261,19 @@
       "thumbnail": "https://i2.ytimg.com/vi/mXtmAVcA_Hc/hqdefault.jpg",
       "views": 35103,
       "score": 5,
-      "rank": 30.86
+      "rank": 30.8
+    },
+    {
+      "id": "KKGLFZIExyQ",
+      "title": "Uran Satybaldiev with the finish! #ufcsaudiarabia",
+      "published": "2026-12-05T18:04:51.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i4.ytimg.com/vi/KKGLFZIExyQ/hqdefault.jpg",
+      "views": 3344,
+      "score": 4,
+      "rank": 30.78
     },
     {
       "id": "aHY47DqAswI",
@@ -2249,43 +2285,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/aHY47DqAswI/hqdefault.jpg",
       "views": 36553,
       "score": 5,
-      "rank": 30.83
-    },
-    {
-      "id": "WsgOqMTXN-E",
-      "title": "Nabil Anane’s Little Brother Is a MONSTER 😱 | Yonis Anane’s Full Fights",
-      "published": "2026-12-03T13:06:16.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i4.ytimg.com/vi/WsgOqMTXN-E/hqdefault.jpg",
-      "views": 1810,
-      "score": 5,
-      "rank": 30.78
-    },
-    {
-      "id": "yug77-6N5Ig",
-      "title": "Leg lock BATTLE 🥋 Join The Inner Circle NOW to see the rest of our main event at ONE SAMURAI 5!",
-      "published": "2026-11-18T12:40:47.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i2.ytimg.com/vi/yug77-6N5Ig/hqdefault.jpg",
-      "views": 58731,
-      "score": 4,
-      "rank": 30.66
-    },
-    {
-      "id": "LXjTWFLz8OU",
-      "title": "Dropping BOMBS 💣 Burengnong batters Kritngern for a first-round KO!",
-      "published": "2026-12-04T15:23:35.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i1.ytimg.com/vi/LXjTWFLz8OU/hqdefault.jpg",
-      "views": 3495,
-      "score": 4,
-      "rank": 30.65
+      "rank": 30.77
     },
     {
       "id": "fjXGqyzzvWQ",
@@ -2297,7 +2297,19 @@
       "thumbnail": "https://i3.ytimg.com/vi/fjXGqyzzvWQ/hqdefault.jpg",
       "views": 225071,
       "score": 3,
-      "rank": 30.65
+      "rank": 30.57
+    },
+    {
+      "id": "yug77-6N5Ig",
+      "title": "Leg lock BATTLE 🥋 Join The Inner Circle NOW to see the rest of our main event at ONE SAMURAI 5!",
+      "published": "2026-11-18T12:40:47.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i2.ytimg.com/vi/yug77-6N5Ig/hqdefault.jpg",
+      "views": 58731,
+      "score": 4,
+      "rank": 30.56
     },
     {
       "id": "SOfVJXGrce0",
@@ -2309,42 +2321,18 @@
       "thumbnail": "https://i4.ytimg.com/vi/SOfVJXGrce0/hqdefault.jpg",
       "views": 75820,
       "score": 4,
-      "rank": 30.57
+      "rank": 30.5
     },
     {
-      "id": "vLz-9xWnQP4",
-      "title": "Zuffa Boxing 14: McKenna vs Aleksejevs | Pre-Show + 1st Prelim",
-      "published": "2026-12-04T14:05:57.000Z",
-      "source": "ufc",
-      "sourceName": "UFC",
-      "channel": "UFC",
-      "thumbnail": "https://i3.ytimg.com/vi/vLz-9xWnQP4/hqdefault.jpg",
-      "views": 10066,
-      "score": 3,
-      "rank": 30.45
-    },
-    {
-      "id": "Nog1eGynrH4",
-      "title": "SCOTTISH TWISTER 🤯🌪️ Hiroba Minowa 🇯🇵 submits Fabio Henrique in highlight-reel fashion!",
-      "published": "2026-12-02T10:33:27.000Z",
+      "id": "WsgOqMTXN-E",
+      "title": "Nabil Anane’s Little Brother Is a MONSTER 😱 | Yonis Anane’s Full Fights",
+      "published": "2026-12-03T13:06:16.000Z",
       "source": "one",
       "sourceName": "ONE Championship",
       "channel": "ONE Championship",
-      "thumbnail": "https://i3.ytimg.com/vi/Nog1eGynrH4/hqdefault.jpg",
-      "views": 2007,
+      "thumbnail": "https://i4.ytimg.com/vi/WsgOqMTXN-E/hqdefault.jpg",
+      "views": 1810,
       "score": 5,
-      "rank": 30.35
-    },
-    {
-      "id": "9Oi4-EsW1lE",
-      "title": "CRAZY comeback 🤯 Detchawalit drops Yodkhunpon three times in Round 2 to improve to 6-0 in ONE!",
-      "published": "2026-11-27T13:35:47.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i2.ytimg.com/vi/9Oi4-EsW1lE/hqdefault.jpg",
-      "views": 18043,
-      "score": 4,
       "rank": 30.32
     },
     {
@@ -2357,7 +2345,31 @@
       "thumbnail": "https://i3.ytimg.com/vi/NO9ygmvdHvY/hqdefault.jpg",
       "views": 188,
       "score": 9,
-      "rank": 30.26
+      "rank": 30.18
+    },
+    {
+      "id": "9Oi4-EsW1lE",
+      "title": "CRAZY comeback 🤯 Detchawalit drops Yodkhunpon three times in Round 2 to improve to 6-0 in ONE!",
+      "published": "2026-11-27T13:35:47.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i2.ytimg.com/vi/9Oi4-EsW1lE/hqdefault.jpg",
+      "views": 18043,
+      "score": 4,
+      "rank": 30.1
+    },
+    {
+      "id": "LXjTWFLz8OU",
+      "title": "Dropping BOMBS 💣 Burengnong batters Kritngern for a first-round KO!",
+      "published": "2026-12-04T15:23:35.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i1.ytimg.com/vi/LXjTWFLz8OU/hqdefault.jpg",
+      "views": 3495,
+      "score": 4,
+      "rank": 30.09
     },
     {
       "id": "_HDTjGbBpdM",
@@ -2369,7 +2381,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/_HDTjGbBpdM/hqdefault.jpg",
       "views": 196347,
       "score": 3,
-      "rank": 30.16
+      "rank": 30.09
     },
     {
       "id": "fOmuD4qvIyU",
@@ -2381,7 +2393,31 @@
       "thumbnail": "https://i3.ytimg.com/vi/fOmuD4qvIyU/hqdefault.jpg",
       "views": 263684,
       "score": 3,
-      "rank": 30.08
+      "rank": 30.04
+    },
+    {
+      "id": "Nog1eGynrH4",
+      "title": "SCOTTISH TWISTER 🤯🌪️ Hiroba Minowa 🇯🇵 submits Fabio Henrique in highlight-reel fashion!",
+      "published": "2026-12-02T10:33:27.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i3.ytimg.com/vi/Nog1eGynrH4/hqdefault.jpg",
+      "views": 2007,
+      "score": 5,
+      "rank": 29.96
+    },
+    {
+      "id": "vLz-9xWnQP4",
+      "title": "Zuffa Boxing 14: McKenna vs Aleksejevs | Pre-Show + 1st Prelim",
+      "published": "2026-12-04T14:05:57.000Z",
+      "source": "ufc",
+      "sourceName": "UFC",
+      "channel": "UFC",
+      "thumbnail": "https://i3.ytimg.com/vi/vLz-9xWnQP4/hqdefault.jpg",
+      "views": 10066,
+      "score": 3,
+      "rank": 29.9
     },
     {
       "id": "YprjMBbv-9o",
@@ -2393,7 +2429,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/YprjMBbv-9o/hqdefault.jpg",
       "views": 15418,
       "score": 5,
-      "rank": 29.93
+      "rank": 29.85
     },
     {
       "id": "u1ZOTzjBXbI",
@@ -2405,7 +2441,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/u1ZOTzjBXbI/hqdefault.jpg",
       "views": 5042,
       "score": 6,
-      "rank": 29.86
+      "rank": 29.79
     },
     {
       "id": "Fn6ChP_DR0o",
@@ -2417,31 +2453,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/Fn6ChP_DR0o/hqdefault.jpg",
       "views": 60026,
       "score": 3,
-      "rank": 29.72
-    },
-    {
-      "id": "t0EKh4gQrKk",
-      "title": "THE 2022 SEASON STARTS WITH A BANG! | PFL 1: 2022 Regular Season | Full Event",
-      "published": "2026-11-28T20:00:16.000Z",
-      "source": "pfl",
-      "sourceName": "PFL",
-      "channel": "PFL MMA",
-      "thumbnail": "https://i1.ytimg.com/vi/t0EKh4gQrKk/hqdefault.jpg",
-      "views": 9762,
-      "score": 4,
-      "rank": 29.64
-    },
-    {
-      "id": "rR4daYIZuAA",
-      "title": "EXKLUZIVNĚ! RONY i KOZMA reagují na oznámený zápas! | Oktagon News #85",
-      "published": "2026-11-25T16:00:09.000Z",
-      "source": "oktagon",
-      "sourceName": "OKTAGON",
-      "channel": "OKTAGON CZSK",
-      "thumbnail": "https://i3.ytimg.com/vi/rR4daYIZuAA/hqdefault.jpg",
-      "views": 15663,
-      "score": 4,
-      "rank": 29.59
+      "rank": 29.55
     },
     {
       "id": "I7K8HTklrG4",
@@ -2453,7 +2465,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/I7K8HTklrG4/hqdefault.jpg",
       "views": 49695,
       "score": 4,
-      "rank": 29.58
+      "rank": 29.52
     },
     {
       "id": "JDg-2IImMPo",
@@ -2465,7 +2477,31 @@
       "thumbnail": "https://i3.ytimg.com/vi/JDg-2IImMPo/hqdefault.jpg",
       "views": 35283,
       "score": 4,
-      "rank": 29.55
+      "rank": 29.46
+    },
+    {
+      "id": "rR4daYIZuAA",
+      "title": "EXKLUZIVNĚ! RONY i KOZMA reagují na oznámený zápas! | Oktagon News #85",
+      "published": "2026-11-25T16:00:09.000Z",
+      "source": "oktagon",
+      "sourceName": "OKTAGON",
+      "channel": "OKTAGON CZSK",
+      "thumbnail": "https://i3.ytimg.com/vi/rR4daYIZuAA/hqdefault.jpg",
+      "views": 15663,
+      "score": 4,
+      "rank": 29.41
+    },
+    {
+      "id": "t0EKh4gQrKk",
+      "title": "THE 2022 SEASON STARTS WITH A BANG! | PFL 1: 2022 Regular Season | Full Event",
+      "published": "2026-11-28T20:00:16.000Z",
+      "source": "pfl",
+      "sourceName": "PFL",
+      "channel": "PFL MMA",
+      "thumbnail": "https://i1.ytimg.com/vi/t0EKh4gQrKk/hqdefault.jpg",
+      "views": 9762,
+      "score": 4,
+      "rank": 29.38
     },
     {
       "id": "vQxTzUJdJLM",
@@ -2477,7 +2513,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/vQxTzUJdJLM/hqdefault.jpg",
       "views": 10315,
       "score": 4,
-      "rank": 29.42
+      "rank": 29.2
     },
     {
       "id": "U75C5HtBJJ0",
@@ -2489,19 +2525,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/U75C5HtBJJ0/hqdefault.jpg",
       "views": 51406,
       "score": 4,
-      "rank": 29.14
-    },
-    {
-      "id": "nksUI1GG8lg",
-      "title": "STARCHED 😵 Superjeng KOs Wuttikrai for his third straight win!",
-      "published": "2026-11-20T16:31:56.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i3.ytimg.com/vi/nksUI1GG8lg/hqdefault.jpg",
-      "views": 20008,
-      "score": 4,
-      "rank": 29.09
+      "rank": 29.1
     },
     {
       "id": "QiIREg6-Bz8",
@@ -2513,7 +2537,19 @@
       "thumbnail": "https://i2.ytimg.com/vi/QiIREg6-Bz8/hqdefault.jpg",
       "views": 160346,
       "score": 3,
-      "rank": 29.09
+      "rank": 29.05
+    },
+    {
+      "id": "nksUI1GG8lg",
+      "title": "STARCHED 😵 Superjeng KOs Wuttikrai for his third straight win!",
+      "published": "2026-11-20T16:31:56.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i3.ytimg.com/vi/nksUI1GG8lg/hqdefault.jpg",
+      "views": 20008,
+      "score": 4,
+      "rank": 28.97
     },
     {
       "id": "83JLkbKrfqY",
@@ -2525,7 +2561,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/83JLkbKrfqY/hqdefault.jpg",
       "views": 4084,
       "score": 5,
-      "rank": 29.06
+      "rank": 28.89
     },
     {
       "id": "e1AorJSwYpw",
@@ -2537,19 +2573,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/e1AorJSwYpw/hqdefault.jpg",
       "views": 39982,
       "score": 4,
-      "rank": 28.79
-    },
-    {
-      "id": "3GoXoytU5qQ",
-      "title": "The Battle of the JOHANS 💥 Johan Estupinan vs. Johan Ghazali | Full Fights",
-      "published": "2026-12-08T07:51:48.000Z",
-      "source": "one",
-      "sourceName": "ONE Championship",
-      "channel": "ONE Championship",
-      "thumbnail": "https://i4.ytimg.com/vi/3GoXoytU5qQ/hqdefault.jpg",
-      "views": 0,
-      "score": 8,
-      "rank": 28.32
+      "rank": 28.75
     },
     {
       "id": "jQJa4eJhU8A",
@@ -2561,7 +2585,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/jQJa4eJhU8A/hqdefault.jpg",
       "views": 43768,
       "score": 3,
-      "rank": 28.31
+      "rank": 28.2
     },
     {
       "id": "dmN2n2gprlE",
@@ -2573,7 +2597,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/dmN2n2gprlE/hqdefault.jpg",
       "views": 3816,
       "score": 5,
-      "rank": 28.2
+      "rank": 28.08
     },
     {
       "id": "uFHGLylgE_o",
@@ -2585,7 +2609,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/uFHGLylgE_o/hqdefault.jpg",
       "views": 21598,
       "score": 4,
-      "rank": 27.93
+      "rank": 27.88
     },
     {
       "id": "nUxxRNkdbfI",
@@ -2597,7 +2621,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/nUxxRNkdbfI/hqdefault.jpg",
       "views": 11939,
       "score": 4,
-      "rank": 27.89
+      "rank": 27.79
     },
     {
       "id": "LY9itMwyvW0",
@@ -2609,7 +2633,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/LY9itMwyvW0/hqdefault.jpg",
       "views": 21205,
       "score": 4,
-      "rank": 27.81
+      "rank": 27.76
     },
     {
       "id": "sMlrf85i1jw",
@@ -2621,7 +2645,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/sMlrf85i1jw/hqdefault.jpg",
       "views": 72915,
       "score": 3,
-      "rank": 27.78
+      "rank": 27.73
     },
     {
       "id": "t4YRzZ4opXw",
@@ -2633,31 +2657,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/t4YRzZ4opXw/hqdefault.jpg",
       "views": 28796,
       "score": 3,
-      "rank": 27.72
-    },
-    {
-      "id": "kH1rzEAtNO8",
-      "title": "Najlepsze momenty gali XTB KSW 123 w Szczecinie- TOP 10 Moments",
-      "published": "2026-11-27T10:36:02.000Z",
-      "source": "ksw",
-      "sourceName": "KSW",
-      "channel": "KSW",
-      "thumbnail": "https://i4.ytimg.com/vi/kH1rzEAtNO8/hqdefault.jpg",
-      "views": 12612,
-      "score": 3,
-      "rank": 27.67
-    },
-    {
-      "id": "9zi3Fq2L6T0",
-      "title": "🇮🇪 #1 FLEURY (17-4) vs. #4 ŠKVOR (11-5) 🇨🇿",
-      "published": "2026-12-01T13:00:09.000Z",
-      "source": "oktagon",
-      "sourceName": "OKTAGON",
-      "channel": "OKTAGON CZSK",
-      "thumbnail": "https://i2.ytimg.com/vi/9zi3Fq2L6T0/hqdefault.jpg",
-      "views": 5159,
-      "score": 3,
-      "rank": 27.56
+      "rank": 27.6
     },
     {
       "id": "L4GijoMczpA",
@@ -2669,7 +2669,19 @@
       "thumbnail": "https://i1.ytimg.com/vi/L4GijoMczpA/hqdefault.jpg",
       "views": 5474,
       "score": 5,
-      "rank": 27.53
+      "rank": 27.48
+    },
+    {
+      "id": "kH1rzEAtNO8",
+      "title": "Najlepsze momenty gali XTB KSW 123 w Szczecinie- TOP 10 Moments",
+      "published": "2026-11-27T10:36:02.000Z",
+      "source": "ksw",
+      "sourceName": "KSW",
+      "channel": "KSW",
+      "thumbnail": "https://i4.ytimg.com/vi/kH1rzEAtNO8/hqdefault.jpg",
+      "views": 12612,
+      "score": 3,
+      "rank": 27.45
     },
     {
       "id": "Z_Jn-AaV6T4",
@@ -2681,31 +2693,31 @@
       "thumbnail": "https://i3.ytimg.com/vi/Z_Jn-AaV6T4/hqdefault.jpg",
       "views": 6782,
       "score": 4,
-      "rank": 27.42
+      "rank": 27.29
     },
     {
-      "id": "XZRpL-dL8zo",
-      "title": "Lashley, Shlemenko & Yamauchi STAR!! | Bellator 162 - Full Event",
-      "published": "2026-11-01T01:00:22.000Z",
-      "source": "bellator",
-      "sourceName": "Bellator",
-      "channel": "BellatorMMA",
-      "thumbnail": "https://i1.ytimg.com/vi/XZRpL-dL8zo/hqdefault.jpg",
-      "views": 19872,
-      "score": 4,
-      "rank": 27.4
-    },
-    {
-      "id": "beUgCqYZnAg",
-      "title": "LEGIERSKI vs. BUCHINGER | Šampion, který už nikdy neměl bojovat, proti nestárnoucí legendě!",
-      "published": "2026-11-15T16:00:10.000Z",
+      "id": "9zi3Fq2L6T0",
+      "title": "🇮🇪 #1 FLEURY (17-4) vs. #4 ŠKVOR (11-5) 🇨🇿",
+      "published": "2026-12-01T13:00:09.000Z",
       "source": "oktagon",
       "sourceName": "OKTAGON",
       "channel": "OKTAGON CZSK",
-      "thumbnail": "https://i3.ytimg.com/vi/beUgCqYZnAg/hqdefault.jpg",
-      "views": 30473,
+      "thumbnail": "https://i2.ytimg.com/vi/9zi3Fq2L6T0/hqdefault.jpg",
+      "views": 5159,
       "score": 3,
-      "rank": 27.18
+      "rank": 27.21
+    },
+    {
+      "id": "3GoXoytU5qQ",
+      "title": "The Battle of the JOHANS 💥 Johan Estupinan vs. Johan Ghazali | Full Fights",
+      "published": "2026-12-08T07:51:48.000Z",
+      "source": "one",
+      "sourceName": "ONE Championship",
+      "channel": "ONE Championship",
+      "thumbnail": "https://i4.ytimg.com/vi/3GoXoytU5qQ/hqdefault.jpg",
+      "views": 0,
+      "score": 8,
+      "rank": 27.19
     },
     {
       "id": "CmxqUf4Ojyo",
@@ -2717,7 +2729,19 @@
       "thumbnail": "https://i4.ytimg.com/vi/CmxqUf4Ojyo/hqdefault.jpg",
       "views": 14680,
       "score": 4,
-      "rank": 27.17
+      "rank": 27.12
+    },
+    {
+      "id": "beUgCqYZnAg",
+      "title": "LEGIERSKI vs. BUCHINGER | Šampion, který už nikdy neměl bojovat, proti nestárnoucí legendě!",
+      "published": "2026-11-15T16:00:10.000Z",
+      "source": "oktagon",
+      "sourceName": "OKTAGON",
+      "channel": "OKTAGON CZSK",
+      "thumbnail": "https://i3.ytimg.com/vi/beUgCqYZnAg/hqdefault.jpg",
+      "views": 30473,
+      "score": 3,
+      "rank": 27.1
     },
     {
       "id": "kGYk9avL02M",
@@ -2729,7 +2753,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/kGYk9avL02M/hqdefault.jpg",
       "views": 7798,
       "score": 4,
-      "rank": 27.15
+      "rank": 27.05
     },
     {
       "id": "QZxJPFwD3C8",
@@ -2741,7 +2765,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/QZxJPFwD3C8/hqdefault.jpg",
       "views": 31279,
       "score": 3,
-      "rank": 27.11
+      "rank": 27.04
     },
     {
       "id": "AqAWAJ-f_NQ",
@@ -2753,7 +2777,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/AqAWAJ-f_NQ/hqdefault.jpg",
       "views": 86,
       "score": 8,
-      "rank": 26.91
+      "rank": 26.83
     },
     {
       "id": "Y-X2J_aT9eU",
@@ -2765,7 +2789,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/Y-X2J_aT9eU/hqdefault.jpg",
       "views": 15217,
       "score": 3,
-      "rank": 26.61
+      "rank": 26.49
     },
     {
       "id": "LkzYvpJJ_Ps",
@@ -2777,7 +2801,7 @@
       "thumbnail": "https://i1.ytimg.com/vi/LkzYvpJJ_Ps/hqdefault.jpg",
       "views": 4587,
       "score": 4,
-      "rank": 26.53
+      "rank": 26.41
     },
     {
       "id": "naMZcSeAK38",
@@ -2789,7 +2813,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/naMZcSeAK38/hqdefault.jpg",
       "views": 1613,
       "score": 3,
-      "rank": 25.62
+      "rank": 25.26
     },
     {
       "id": "-B-CrLrxCQc",
@@ -2801,7 +2825,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/-B-CrLrxCQc/hqdefault.jpg",
       "views": 1685,
       "score": 3,
-      "rank": 25.61
+      "rank": 25.26
     },
     {
       "id": "wiLfcMDR3Rg",
@@ -2813,7 +2837,7 @@
       "thumbnail": "https://i4.ytimg.com/vi/wiLfcMDR3Rg/hqdefault.jpg",
       "views": 582,
       "score": 3,
-      "rank": 24.12
+      "rank": 23.73
     },
     {
       "id": "5b6_J7Jsl2g",
@@ -2825,7 +2849,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/5b6_J7Jsl2g/hqdefault.jpg",
       "views": 0,
       "score": 5,
-      "rank": 21.46
+      "rank": 20.47
     },
     {
       "id": "NY4vZtfWIgc",
@@ -2837,7 +2861,7 @@
       "thumbnail": "https://i3.ytimg.com/vi/NY4vZtfWIgc/hqdefault.jpg",
       "views": 0,
       "score": 4,
-      "rank": 21.05
+      "rank": 19.78
     },
     {
       "id": "uZllrYYY5-c",
@@ -2849,7 +2873,7 @@
       "thumbnail": "https://i2.ytimg.com/vi/uZllrYYY5-c/hqdefault.jpg",
       "views": 0,
       "score": 3,
-      "rank": 15.54
+      "rank": 14.84
     }
   ],
   "problems": [
